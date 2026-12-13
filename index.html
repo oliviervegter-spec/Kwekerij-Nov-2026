@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Oude fruitbomen kopen in Drenthe | Historisch Fruit, Nieuw Leven</title>
-<meta name="description" content="Oude appel- en perenbomen uit Noord-Nederland, zelf geënt in Peize. Halfstam € 35, laagstam € 20. Plantseizoen november–maart, ophalen in overleg.">
+<title>Fruitboom kopen in Groningen, Drenthe of Friesland | Historisch Fruit</title>
+<meta name="description" content="Appelboom of perenboom kopen in Groningen, Drenthe of Friesland? Oude streekrassen, zelf geënt in Peize. Halfstam € 35, laagstam € 20. Ophalen in overleg.">
 <link rel="canonical" href="https://historischfruitnieuwleven.nl/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://historischfruitnieuwleven.nl/">
-<meta property="og:title" content="Oude fruitbomen kopen in Drenthe | Historisch Fruit, Nieuw Leven">
-<meta property="og:description" content="Oude appel- en perenbomen uit Noord-Nederland, zelf geënt in Peize. Halfstam € 35, laagstam € 20. Plantseizoen november–maart, ophalen in overleg.">
+<meta property="og:title" content="Fruitboom kopen in Groningen, Drenthe of Friesland | Historisch Fruit">
+<meta property="og:description" content="Appelboom of perenboom kopen in Groningen, Drenthe of Friesland? Oude streekrassen, zelf geënt in Peize. Halfstam € 35, laagstam € 20. Ophalen in overleg.">
 <meta property="og:image" content="https://historischfruitnieuwleven.nl/images/og-boomgaard.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Appelboom vol rode appels bij een Drentse boerderij in de herfst">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&family=Libre+Franklin:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
 <style>
 html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
 /* Layout: kwekerijcatalogus. Smalle leeskolom, rassen als zinken boomlabels met een pluk- en bewaarkalender. */
@@ -85,6 +85,16 @@ nav.main a.on{background:var(--ink);color:var(--bg)}
 .listlink{font-family:var(--mono);font-size:.85rem;border:1.5px solid var(--accent);color:var(--accent)!important;margin-left:6px}
 .listlink b{color:inherit}
 section{scroll-margin-top:84px}
+.seasonpill{display:inline-flex;flex-direction:column;gap:1px;text-decoration:none;color:var(--ink);border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--paper));padding:.35em .9em .4em;border-radius:0 6px 6px 0;line-height:1.2;flex-shrink:0}
+.seasonpill .sp-k{font-family:var(--display);font-weight:400;font-size:1.1rem;color:var(--accent);white-space:nowrap}
+.seasonpill .sp-v{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.seasonpill:hover .sp-k{text-decoration:underline;text-underline-offset:3px}
+@media (min-width:981px){
+  header.site .wrap{flex-wrap:wrap;padding-block:12px 8px;row-gap:6px}
+  .mark{order:1}.seasonpill{order:2;margin-left:auto}
+  nav.main{order:3;width:100%;margin-left:-.8em}
+  section{scroll-margin-top:124px}
+}
 @media (max-width:980px){
   header.site .wrap{flex-wrap:wrap;padding-block:10px 0}
   nav.main{order:3;width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:10px;margin-inline:-4px;-webkit-overflow-scrolling:touch}
@@ -92,6 +102,7 @@ section{scroll-margin-top:84px}
   nav.main a{font-size:.92rem;padding:.4em .85em;background:var(--paper);border:1px solid var(--line)}
   nav.main a.on{border-color:var(--ink)}
   .listlink{margin-left:0}
+  .seasonpill{order:2;padding:.25em .7em .3em}.seasonpill .sp-k{font-size:1rem}.seasonpill .sp-v{font-size:.8rem}
   section{scroll-margin-top:118px}
 }
 
@@ -198,6 +209,15 @@ details p{margin-top:10px;font-size:.93rem;color:var(--muted)}
 .price{margin-top:44px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;border-top:2px solid var(--ink);padding-top:18px}
 .price strong{font-family:var(--display);font-weight:400;font-size:2.4rem}
 .price span{color:var(--muted)}
+.faq{margin-top:28px;max-width:72ch;display:grid}
+.faq details{padding:14px 0;border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.25}
+.faq details p{font-size:1rem}
+.grp{grid-column:1/-1;margin-top:28px;display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.grp:first-child{margin-top:0}
+.grp span{font-family:var(--body);font-size:.9rem;color:var(--muted)}
+.card .more{font-size:.88rem;color:var(--accent);text-underline-offset:3px;justify-self:start}
 
 /* missie */
 .mission{background:var(--ink);color:var(--bg);padding-block:clamp(64px,10vw,120px)}
@@ -320,6 +340,44 @@ textarea{min-height:110px;resize:vertical}
 footer{border-top:1px solid var(--line);padding-block:28px;font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://historischfruitnieuwleven.nl/#kwekerij", "name": "Historisch Fruit, Nieuw Leven", "description": "Fruitboomkwekerij in Peize met appelbomen en perenbomen van oude rassen uit Noord-Nederland, zelf geënt.", "url": "https://historischfruitnieuwleven.nl/", "image": "https://historischfruitnieuwleven.nl/images/og-boomgaard.jpg", "priceRange": "€20 – €35", "address": {"@type": "PostalAddress", "addressLocality": "Peize", "addressRegion": "Drenthe", "addressCountry": "NL"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Groningen"}, {"@type": "AdministrativeArea", "name": "Drenthe"}, {"@type": "AdministrativeArea", "name": "Friesland"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Fruitbomen", "itemListElement": [{"@type": "Offer", "name": "Halfstam fruitboom, tweejarig", "price": "35", "priceCurrency": "EUR"}, {"@type": "Offer", "name": "Laagstam fruitboom, eenjarig", "price": "20", "priceCurrency": "EUR"}]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Waar kan ik een oude appelboom of perenboom kopen in Groningen, Drenthe of Friesland?", "acceptedAnswer": {"@type": "Answer", "text": "Bij mij in Peize, net onder de stad Groningen. Ik kweek appelbomen en perenbomen van oude rassen die bij het Noorden horen. Je haalt de bomen op in Peize, op een moment dat we samen afspreken."}}, {"@type": "Question", "name": "Wat kost een fruitboom?", "acceptedAnswer": {"@type": "Answer", "text": "Een halfstam fruitboom (tweejarig) kost € 35, een laagstam (eenjarig) € 20."}}, {"@type": "Question", "name": "Wanneer plant je een appelboom of perenboom?", "acceptedAnswer": {"@type": "Answer", "text": "Van november tot en met maart, als de boom in winterrust is. Dan slaat hij het best aan. Na maart moet je wachten tot november."}}, {"@type": "Question", "name": "Welke fruitboom past in een kleine tuin?", "acceptedAnswer": {"@type": "Answer", "text": "Kies dan een laagstam. Die wordt ongeveer 2,5 tot 3 meter hoog, is makkelijk te plukken en draagt doorgaans eerder vrucht. Een halfstam wordt 4 tot 6 meter en past beter in een grote tuin, op een erf of in een boomgaard."}}, {"@type": "Question", "name": "Heb ik twee appelbomen of perenbomen nodig?", "acceptedAnswer": {"@type": "Answer", "text": "Meestal wel. De meeste rassen dragen pas goed vrucht als er een ander ras van dezelfde soort in de buurt bloeit, ook bij de buren. Zoete Winterkroon en Bloemzoete zijn zelfbestuivend. Twijfel je, vraag het gerust."}}, {"@type": "Question", "name": "Kan ik een fruitboom als cadeau geven?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, een oude appelboom of perenboom is een mooi cadeau voor een jubileum, afscheid, verjaardag, bruiloft of nieuw huis. Vertel in je aanvraag voor wie de boom is en waar hij komt te staan, dan denk ik mee over een passend ras met een verhaal."}}, {"@type": "Question", "name": "Welke rassen komen echt uit Groningen, Drenthe of Friesland?", "acceptedAnswer": {"@type": "Answer", "text": "Streekrassen uit het Noorden in mijn assortiment zijn de Groninger Pippeling, Judine, Veendammer Glorie, Rode Pippeling, Valkappel, Schone van Iephof, Willem III, Zoete Winterkroon, Groninger Kroon en de Woudbloem Renet. Daarnaast kweek ik oude rassen die hier van oudsher veel zijn geteeld."}}]}</script>
+<style id="skin">
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{--bg:#ffffff;--paper:#eef4ea;--ink:#14201a;--muted:#4f5b53;--line:#dbe5d6;--accent:#2f6b42;--leaf:#2f6b42;--tag:#ffffff;--tag-edge:#b9cdb2;--bar:#f0a9ba;--on-accent:#fff;--band-accent:#f6b9c7;--sky:#eef4ea;--display:"Schibsted Grotesk",system-ui,sans-serif;--body:"Schibsted Grotesk",system-ui,sans-serif;--mono:"Schibsted Grotesk",system-ui,sans-serif;color-scheme:light}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.3rem)}
+h2{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+.card h3,.why h3,.steps h3{font-weight:700;letter-spacing:-.02em}
+.eyebrow{text-transform:none;letter-spacing:0;font-weight:600;font-size:1rem;color:var(--accent)}
+header.site{background:#fff;box-shadow:none}
+.mark{font-weight:800;letter-spacing:-.03em}.mark i{font-style:normal;color:var(--accent)}
+.hero{background:#d9e8cf}
+.hero h1 em{font-style:normal;color:#c8355f}
+.hero .lead{color:#33423a}
+.tag{background:#fff;border:0;border-radius:24px;transform:rotate(-3deg)}
+.tag::before{background:#d9e8cf}
+.btn,.chip,.add{font-weight:700}
+.card{border:0;border-radius:24px;background:var(--paper)}
+.card .kind,.card .origin,.stam,.legend,.kal .months,.kal .caption,.batch dt,.batch .when,.cap .step,.facts{letter-spacing:0}
+.card .kind{text-transform:none;font-weight:700;color:var(--accent);font-size:.85rem}
+.kal .dot,.legend .d{background:#c8355f}
+.stam{border:0;background:#fff;border-radius:999px}
+.mission{background:#1e3a29}.mission blockquote{font-weight:800;letter-spacing:-.03em}.mission blockquote em{font-style:normal}
+.why div{border-top:0;background:var(--paper);border-radius:24px;padding:22px}
+section + section{border-top:0}
+#stamvorm,#ophalen,#vragen{background:#f6f9f3}
+.scale,form,.player{border:0;border-radius:24px}
+#stamvorm .scale,#ophalen .price{background:#fff}
+.season,.seasonpill{border-left:0;border-radius:14px}
+.price{border-top:0;background:var(--paper);border-radius:24px;padding:24px}
+.price strong{font-weight:800}
+footer{background:#d9e8cf}
+.seasonpill{background:#c8355f;border-radius:14px;box-shadow:0 6px 16px -8px rgba(200,53,95,.7)}
+.seasonpill .sp-k{color:#fff;font-weight:700}
+.seasonpill .sp-v{color:#ffe1e9}
+.seasonpill:hover{background:#b02b51}
+
+</style>
 </head>
 <body>
 
@@ -331,10 +389,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       <a href="#stamvorm">Halfstam &amp; laagstam</a>
       <a href="#rassen">Rassen</a>
       <a href="#ophalen">Ophalen</a>
+      <a href="#cadeau">Cadeau</a>
       <a href="#uitleg">Uitleg</a>
+      <a href="#vragen">Vragen</a>
       <a href="#contact">Contact</a>
       <a class="listlink" href="#contact">Mijn lijst <b id="count">0</b></a>
     </nav>
+    <a class="seasonpill" id="seasonPill" href="#contact" title="Fruitbomen plant je in de winterrust, van november tot en met maart"><strong class="sp-k" id="seasonHd">Plantseizoen t/m maart</strong><span class="sp-v" id="seasonTxt">Reserveer op tijd</span></a>
   </div>
 </header>
 
@@ -342,9 +403,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
-        <span class="eyebrow">Fruitboomkwekerij in Peize, Drenthe</span>
-        <h1>Oude appel- en perenrassen uit het Noorden, <em>terug in de tuin</em></h1>
-        <p class="lead">Bomen die je niet in het tuincentrum vindt. Rassen als de Groninger Pippeling, Veendammer Glorie en de Notarisappel, zelf geënt en gekweekt zonder bestrijdingsmiddelen of kunstmest.</p>
+        <span class="eyebrow">Fruitboomkwekerij in Peize, bij Groningen</span>
+        <h1>Oude appelbomen en perenbomen uit het Noorden, <em>terug in de tuin</em></h1>
+        <p class="lead">Fruitbomen die je niet in het tuincentrum vindt. Appelbomen en perenbomen van rassen als de Groninger Pippeling, Veendammer Glorie en de Notarisappel, zelf geënt en gekweekt zonder bestrijdingsmiddelen of kunstmest. Voor tuinen in Groningen, Drenthe en Friesland.</p>
         <div class="ctas">
           <a class="btn primary" href="#rassen">Bekijk de rassen</a>
           <a class="btn" href="#missie">Mijn missie</a>
@@ -450,8 +511,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
           <h3>Halfstam</h3>
           <p>Een stevige boom voor een grotere tuin, erf of boomgaard. Je loopt er straks onder door en hij gaat generaties mee.</p>
           <dl>
-            <dt>Leeftijd</dt><dd>Tweejarig</dd>
+            <dt>Leeftijd</dt><dd>Tweejarig: de boom heeft na het enten twee groeiseizoenen gehad</dd>
             <dt>Vorm nu</dt><dd>Spil: een rechte stam zonder zijtakken. Jij vormt de kroon de komende jaren door te snoeien.</dd>
+            <dt>Onderstam</dt><dd>M7 voor appels, Pyrodwarf voor peren</dd>
             <dt>Volgroeid</dt><dd>Ongeveer 4 tot 6 meter</dd>
             <dt>Geschikt voor</dt><dd>Ruime tuinen, erven, kleine boomgaarden, diverse grondsoorten</dd>
             <dt>Rassen</dt><dd>16 rassen: 14 appels en 2 peren</dd>
@@ -464,11 +526,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
           <h3>Laagstam</h3>
           <p>Een compacte boom voor kleinere tuinen. Makkelijk te plukken en te snoeien, en hij draagt doorgaans eerder vrucht.</p>
           <dl>
-            <dt>Leeftijd</dt><dd>Eenjarig</dd>
+            <dt>Leeftijd</dt><dd>Eenjarig: de boom heeft na het enten één groeiseizoen gehad</dd>
             <dt>Vorm nu</dt><dd>Jonge spil, klaar om zelf op te kweken</dd>
             <dt>Volgroeid</dt><dd>Ongeveer 2,5 tot 3 meter</dd>
             <dt>Geschikt voor</dt><dd>Kleine tuinen, langs een pad of hek, met een steunpaal</dd>
-            <dt>Rassen</dt><dd><span id="nLaag">7</span> rassen. Appels: Woudbloemreinet, Princesse Noble, Notarisappel, Groninger Kroon en Willem III. Peren: Beurré Hardy en Noord-Hollandse Suikerpeer</dd>
+            <dt>Rassen</dt><dd><span id="nLaag">7</span> rassen. Appels: Woudbloem Renet, Princesse Noble, Notarisappel, Groninger Kroon en Willem III. Peren: Beurré Hardy en Koningspeer</dd>
             <dt>Prijs</dt><dd>€ 20 per boom</dd>
           </dl>
         </article>
@@ -500,13 +562,349 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         </label>
       </div>
       <div class="legend"><span><i class="d"></i>plukrijp</span><span><i class="b"></i>eettijd</span></div>
-      <div class="grid" id="grid"></div>
+      <div class="grid" id="grid"><h3 class="grp">Appelbomen <span>17 rassen</span></h3><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Oud Nederlands ras</span></div>
+    <h3>Bloemzoete</h3>
+    <p class="taste">Kleine tot middelgrote gele appel met een roodgestreepte blos. Aangenaam zoet en vrij zacht.</p>
+    <div class="kal" aria-label="Pluk eind september · eetbaar tot december">
+      <div class="track">
+        <span class="bar" style="left:20.000000000000007%;width:34.44444444444444%"></span>
+        <span class="dot" style="left:20.000000000000007%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eind september · eetbaar tot december</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam best">Zelfbestuivend</span></div>
+    <details><summary>Het verhaal</summary><p>Ook bekend als Zoete Bloemée. Een oude Nederlandse potappel die ook lekker is uit de hand en om te drogen, en die in het Noorden nog regelmatig in oude boomgaarden staat. Er bestaan meerdere Bloemzoeten die op elkaar lijken maar op verschillende momenten rijpen. Boom en vrucht zijn gezond, hij voldoet op elke grond, is zelfbestuivend en kan grote oogsten geven. De boom kan bijzonder oud worden.</p></details>
+    <a class="more" href="rassen/bloemzoete/">Meer over de Bloemzoete</a>
+    <button class="add" type="button" data-id="bloemzoete" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Geteeld in het Noorden</span></div>
+    <h3>Glorie van Holland</h3>
+    <p class="taste">Middelgrote, sappige handappel, lichtgeel met veel oranje en rode strepen aan de zonkant. Zachtzuur, doet denken aan Elstar.</p>
+    <div class="kal" aria-label="Pluk eerste helft oktober · eetbaar tot half januari">
+      <div class="track">
+        <span class="bar" style="left:24.444444444444436%;width:36.66666666666668%"></span>
+        <span class="dot" style="left:24.444444444444436%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eerste helft oktober · eetbaar tot half januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam best">Goede bestuiver</span></div>
+    <details><summary>Het verhaal</summary><p>Een prima handappel die regelmatig en goed draagt. De boom blijft klein, wat hem geschikt maakt voor een gewone tuin. Hij voelt zich het best op zandgrond.</p></details>
+    <a class="more" href="rassen/glorie-van-holland/">Meer over de Glorie van Holland</a>
+    <button class="add" type="button" data-id="glorie-van-holland" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Noordbroek (Gr.), ca. 1875</span></div>
+    <h3>Groninger Kroon</h3>
+    <p class="taste">Kleine tot middelgrote, wat langwerpige appel, groen met rode vlekken en strepen. Vast, zacht zuur met een goed aroma en bijzonder rijk aan vitamine C.</p>
+    <div class="kal" aria-label="Pluk half oktober · eetbaar tot maart">
+      <div class="track">
+        <span class="bar" style="left:27.77777777777778%;width:59.99999999999999%"></span>
+        <span class="dot" style="left:27.77777777777778%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk half oktober · eetbaar tot maart</span>
+    </div>
+    <div class="stams"><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Ook Zure Kroon genoemd. Omstreeks 1875 gevonden door S.H. Brouwer in Noordbroek, in de tuin van de familie Engels, en vernoemd naar zijn vrouw Jantje Kroon. Hij was zeer gewild in het Noorden en werd ook veel aangeplant in de IJsselstreek en de Betuwe. Een regelmatige drager die geen bijzondere eisen aan de grond stelt. Samen met Zoete Kroon en Noorderkroon hoort hij bij het Groningse rijtje kronen.</p></details>
+    <a class="more" href="rassen/groninger-kroon/">Meer over de Groninger Kroon</a>
+    <button class="add" type="button" data-id="groninger-kroon" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Holwierde (Gr.), ca. 1918</span></div>
+    <h3>Groninger Pippeling</h3>
+    <p class="taste">Tamelijk grote, ronde en stevige appel, geel met een flinke blos. Eerst lichtzuur, bij bewaren zoeter.</p>
+    <div class="kal" aria-label="Pluk half oktober · eetbaar tot april">
+      <div class="track">
+        <span class="bar" style="left:27.77777777777778%;width:66.66666666666666%"></span>
+        <span class="dot" style="left:27.77777777777778%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk half oktober · eetbaar tot april</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Rond 1918 als zaailing gevonden in een fruittuin in Holwierde. In de jaren veertig werd hij op bescheiden schaal in Noord-Groningen aangeplant als half- en hoogstam. Door zijn steile, stevige groei en ruime takstand past hij goed boven een moestuin. Hij draagt al vroeg, heeft weinig last van kanker en schurft en is in april nog goed van smaak.</p></details>
+    <a class="more" href="rassen/groninger-pippeling/">Meer over de Groninger Pippeling</a>
+    <button class="add" type="button" data-id="groninger-pippeling" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Zeer oud ras</span></div>
+    <h3>Herfst Zijdenhempje</h3>
+    <p class="taste">Klein tot middelgroot, glad en bijna wit met rode streepjes. Zacht zuur, aromatisch en heerlijk van smaak.</p>
+    <div class="kal" aria-label="Eetrijp begin oktober – januari">
+      <div class="track">
+        <span class="bar" style="left:22.22222222222222%;width:43.333333333333336%"></span>
+        
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Eetrijp begin oktober – januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een zeer oude handappel en een fraaie tentoonstellingsappel. De naam verwijst naar het zijdeachtige, bedauwde uiterlijk van de vrucht. Een publicatie uit 1876 noemde hem een van de fijnste tafelappels. Bij de Menkemaborg in Uithuizen staan er nog negen. Zelfs gekneusde appels blijven goed. De bomen groeien steil, zijn gezond en dragen rijk, het liefst op kalkrijke klei.</p></details>
+    <a class="more" href="rassen/herfst-zijdenhempje/">Meer over de Herfst Zijdenhempje</a>
+    <button class="add" type="button" data-id="herfst-zijdenhempje" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Eelde (Dr.), ca. 1875</span></div>
+    <h3>Judine</h3>
+    <p class="taste">Grote, brede appel, diep geel met bleekrode strepen aan de zonkant. Stevig, aangenaam lichtzuur en aromatisch.</p>
+    <div class="kal" aria-label="Pluk begin september · eetbaar tot eind januari">
+      <div class="track">
+        <span class="bar" style="left:13.333333333333325%;width:54.44444444444444%"></span>
+        <span class="dot" style="left:13.333333333333325%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk begin september · eetbaar tot eind januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een plaatselijk ras uit Eelde. Rond 1875 opgegroeid uit een pitje dat de jonge Judine Arends-Arends had geplant, en naar haar vernoemd. Het ras werd teruggevonden in een tuin aan de Esweg in Eelde: Gerrit Bazuin had als jongeman bij kwekerij Arends gewerkt en een ent mee naar huis genomen. In 1994 zijn van die ruim tachtig jaar oude boom weer enten gehaald. Groeit van oudsher op zandgrond.</p></details>
+    <a class="more" href="rassen/judine/">Meer over de Judine</a>
+    <button class="add" type="button" data-id="judine" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Lunteren, ca. 1890</span></div>
+    <h3>Notarisappel</h3>
+    <p class="taste">Grote, fraaie hand- en moesappel met een wat vettige schil. Lichtzuur en rijk aan vitamine C.</p>
+    <div class="kal" aria-label="Pluk eerste helft oktober · eetbaar tot januari">
+      <div class="track">
+        <span class="bar" style="left:24.444444444444436%;width:41.11111111111112%"></span>
+        <span class="dot" style="left:24.444444444444436%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eerste helft oktober · eetbaar tot januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Rond 1890 gewonnen door notaris Van den Ham in Lunteren, vermoedelijk uit een zaailing van de Princesse Noble. De appels verschillen nogal in vorm en kleur en zijn direct na de pluk al lekker. Een sterke groeier met een grote, brede kroon die het best gedijt op droge, goed ontwaterde grond. Op zandgrond kleuren de appels het mooist.</p></details>
+    <a class="more" href="rassen/notarisappel/">Meer over de Notarisappel</a>
+    <button class="add" type="button" data-id="notarisappel" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Vermoedelijk Nederland, begin 20e eeuw</span></div>
+    <h3>Oranje Reinette van Pomona</h3>
+    <p class="taste">Middelgroot en gaaf, helder strogeel tot oranjegeel met een lichte oranjerode blos. Knapperig, zacht zuur met een bijzonder aroma.</p>
+    <div class="kal" aria-label="Pluk half oktober · eetbaar tot januari">
+      <div class="track">
+        <span class="bar" style="left:27.77777777777778%;width:37.77777777777778%"></span>
+        <span class="dot" style="left:27.77777777777778%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk half oktober · eetbaar tot januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Er bestaan twee Oranje Reinettes; in het Noorden is de Oranje Reinette van Pomona het meest aangeplant. Hij werd begin 20e eeuw gevonden en is te zien als een verbeterde versie van de oudere Oranje Reinette: iets groter, van betere kwaliteit en met een beter groeiende boom. Een uitstekende handappel die ook goed is als moesappel. Middelgrote boom, geschikt voor bijna alle grondsoorten en weinig last van ziekten.</p></details>
+    <a class="more" href="rassen/oranje-reinette-van-pomona/">Meer over de Oranje Reinette van Pomona</a>
+    <button class="add" type="button" data-id="oranje-reinette-van-pomona" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Zeer oud ras, rond 1700 al bekend</span></div>
+    <h3>Princesse Noble</h3>
+    <p class="taste">Middelgrote, wat langwerpige appel, geelgroen tot geel met rode strepen. Vrij hard, zoetzuur en kruidig van aroma.</p>
+    <div class="kal" aria-label="Pluk oktober · eetbaar november – januari">
+      <div class="track">
+        <span class="bar" style="left:24.444444444444436%;width:41.11111111111112%"></span>
+        <span class="dot" style="left:24.444444444444436%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk oktober · eetbaar november – januari</span>
+    </div>
+    <div class="stams"><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een zeer oud, mogelijk Nederlands ras dat rond 1700 al bekend was. In Groningen en Friesland heet hij Franse Kroon. Zijn gewaardeerde zoetzure smaak met kruidig aroma maakte hem tot ouder van andere rassen: de Notarisappel en Willem III stammen er vermoedelijk van af. Een prima handappel.</p></details>
+    <a class="more" href="rassen/princesse-noble/">Meer over de Princesse Noble</a>
+    <button class="add" type="button" data-id="princesse-noble" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Schildwolde (Gr.), ca. 1930</span></div>
+    <h3>Rode Pippeling</h3>
+    <p class="taste">Grote tot zeer grote, schitterende appel: geel met een rode tot purperen blos en een waslaagje. Prima smaak.</p>
+    <div class="kal" aria-label="Pluk eerste helft oktober · eetbaar tot eind december">
+      <div class="track">
+        <span class="bar" style="left:24.444444444444436%;width:30.000000000000014%"></span>
+        <span class="dot" style="left:24.444444444444436%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eerste helft oktober · eetbaar tot eind december</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Ook Rode Peppeling genoemd. Rond 1930 gevonden door de heer Van der Helm in Schildwolde en daar plaatselijk verspreid. Hij lijkt veel op de Duitse Schöner von Nordhausen. De boom blijft niet al te groot.</p></details>
+    <a class="more" href="rassen/rode-pippeling/">Meer over de Rode Pippeling</a>
+    <button class="add" type="button" data-id="rode-pippeling" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Bergum (Fr.), 1943</span></div>
+    <h3>Schone van Iephof</h3>
+    <p class="taste">Grote, wat hoekige appel die fraai paarsrood kan kleuren. Knappend, sappig en prima van smaak.</p>
+    <div class="kal" aria-label="Pluk vanaf oktober · 4 tot 6 weken houdbaar, gekoeld veel langer">
+      <div class="track">
+        <span class="bar" style="left:23.33333333333333%;width:15.555555555555564%"></span>
+        <span class="dot" style="left:23.33333333333333%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk vanaf oktober · 4 tot 6 weken houdbaar, gekoeld veel langer</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>In 1943 gekweekt door Anne Bosgra van kwekerij Bosgra in Bergum, een van de Friese streekrassen. De appels verschillen in vorm, grootte en kleur. Hij voldoet op alle grondsoorten en is voor alle doeleinden geschikt: een goede appel voor de eigen tuin.</p></details>
+    <a class="more" href="rassen/schone-van-iephof/">Meer over de Schone van Iephof</a>
+    <button class="add" type="button" data-id="schone-van-iephof" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Loppersum (Gr.), 1910–1920</span></div>
+    <h3>Valkappel</h3>
+    <p class="taste">Middelgrote, buitengewoon fraaie appel, warm geel met karmijnrode strepen. Smakelijk zoetzuur.</p>
+    <div class="kal" aria-label="Eetrijp september – oktober">
+      <div class="track">
+        <span class="bar" style="left:11.11111111111111%;width:21.11111111111111%"></span>
+        
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Eetrijp september – oktober</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een streekras dat tussen 1910 en 1920 rond Loppersum werd aangeplant en zich van daar over Groningen en Noord-Drenthe verspreidde, waar hij nog regelmatig voorkomt. Een zeer gezonde, vrij grote boom: exemplaren van meer dan tachtig jaar oud zijn geen uitzondering. Geschikt voor alle gronden. Hij vraagt wat geduld, maar draagt daarna zeer rijk.</p></details>
+    <a class="more" href="rassen/valkappel/">Meer over de Valkappel</a>
+    <button class="add" type="button" data-id="valkappel" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Winschoten, ca. 1930</span></div>
+    <h3>Veendammer Glorie</h3>
+    <p class="taste">Grote tot zeer grote gele appel met een fraaie, roodgestreepte blos. Goed van smaak.</p>
+    <div class="kal" aria-label="Pluk oktober · eetbaar tot januari">
+      <div class="track">
+        <span class="bar" style="left:25.555555555555564%;width:39.99999999999999%"></span>
+        <span class="dot" style="left:25.555555555555564%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk oktober · eetbaar tot januari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Rond 1930 gekweekt door boomkweker Kuiper uit Winschoten, als kruising van de Zedeling (Bramley’s Seedling) en de Groninger Kroon. De boom groeit in het begin flink en wordt een middelgrote, mooi gevormde boom. De schil is wat teer, dus pluk de appels met zorg. Goed te telen op zand- en veengrond.</p></details>
+    <a class="more" href="rassen/veendammer-glorie/">Meer over de Veendammer Glorie</a>
+    <button class="add" type="button" data-id="veendammer-glorie" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Midwolde (Oldambt), ca. 1930</span></div>
+    <h3>Willem III</h3>
+    <p class="taste">Handappel die veel lijkt op de Princesse Noble, maar groter en roder.</p>
+    <div class="kal" aria-label="Eetrijp oktober – december">
+      <div class="track">
+        <span class="bar" style="left:22.22222222222222%;width:32.22222222222223%"></span>
+        
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Eetrijp oktober – december</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een Gronings streekras, rond 1930 gevonden door onderwijzer Luide Mulder in Midwolde in het Oldambt. Waarschijnlijk een zaailing van de Princesse Noble, een zeer oud ras met een kruidig zoetzuur aroma. Willem III heeft grotere, rodere vruchten en de boom groeit sterker.</p></details>
+    <a class="more" href="rassen/willem-iii/">Meer over de Willem III</a>
+    <button class="add" type="button" data-id="willem-iii" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Woudbloem (Gr.), jaren tachtig</span></div>
+    <h3>Woudbloem Renet</h3>
+    <p class="taste">Middelgrote, stevige en vrij harde appel met een rode blos, een beetje zoals een goudrenet. Friszuur en aangenaam van smaak.</p>
+    <div class="kal" aria-label="Pluk september – oktober">
+      <div class="track">
+        <span class="bar" style="left:17.77777777777777%;width:14.44444444444445%"></span>
+        <span class="dot" style="left:17.77777777777777%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk september – oktober</span>
+    </div>
+    <div class="stams"><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een jong Gronings ras. In de jaren tachtig zag pomoloog Lucas Duijts uit Noordbroek een appelzaailing opkomen tussen de struiken bij het natuurgebied in Woudbloem, waar zijn schapen graasden. Toen er een paar jaar later appels aan kwamen, bleken ze erg lekker, en in de literatuur kon hij het ras nergens terugvinden: een nieuwe soort. Hij plantte het boompje over naar zijn eigen boomgaard en noemde het naar de vindplaats. Inmiddels staat er in bijna elke tuin in Woudbloem een. Een gezonde, snelle en forse groeier die op elke grond goed doet. Een handappel die ook uitstekend is voor appelmoes, want bij het koken valt hij mooi uiteen. Als laagstam blijft de boom veel kleiner dan de forse bomen die je in oude boomgaarden ziet.</p></details>
+    <a class="more" href="rassen/woudbloemreinet/">Meer over de Woudbloem Renet</a>
+    <button class="add" type="button" data-id="woudbloemreinet" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel</span><span class="origin">Engeland, vóór 1813</span></div>
+    <h3>Zedeling (Bramley’s Seedling)</h3>
+    <p class="taste">Grote tot zeer grote groene appel. Een onovertroffen moesappel en na lang bewaren ook een handappel.</p>
+    <div class="kal" aria-label="Pluk tweede helft oktober · eetbaar tot begin april">
+      <div class="track">
+        <span class="bar" style="left:28.888888888888886%;width:62.222222222222214%"></span>
+        <span class="dot" style="left:28.888888888888886%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk tweede helft oktober · eetbaar tot begin april</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam best">Triploïde: 2 bestuivers nodig</span></div>
+    <details><summary>Het verhaal</summary><p>Vóór 1813 gevonden door Betty Brailsford in haar tuin in Southwell, Nottinghamshire. In Groningen en Drenthe heet hij van oudsher Sedeling of Zedeling, en in Noord-Nederland komt hij nog regelmatig voor. Een zeer sterke, gezonde boom die zelfs op schrale grond goed groeit en vroeg en regelmatig draagt. Hij is triploïde en heeft twee andere appelrassen in de buurt nodig voor bestuiving. Als halfstam wordt het een flinke boom die wat ruimte vraagt.</p></details>
+    <a class="more" href="rassen/bramleys-seedling/">Meer over de Zedeling (Bramley’s Seedling)</a>
+    <button class="add" type="button" data-id="bramleys-seedling" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">appel · streekras</span><span class="origin">Noordbroek (Gr.), ca. 1870</span></div>
+    <h3>Zoete Winterkroon</h3>
+    <p class="taste">Middelgrote, platronde appel, glimmend rood met donkerrode strepen. Aromatisch zoet.</p>
+    <div class="kal" aria-label="Pluk eind september · eetbaar tot februari">
+      <div class="track">
+        <span class="bar" style="left:20.000000000000007%;width:56.666666666666664%"></span>
+        <span class="dot" style="left:20.000000000000007%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eind september · eetbaar tot februari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span><span class="stam best">Zelfbestuivend</span></div>
+    <details><summary>Het verhaal</summary><p>Ook Zoete Kroon genoemd: de meest geteelde en beste zoete appel van het Noorden. Rond 1870 gevonden door S.H. Brouwer in Noordbroek, in de tuin van mevrouw Van der Molen-Stelmaker, en net als de Groninger Kroon vernoemd naar zijn vrouw Jantje Kroon. Lekker uit de hand en als potappel. Een buitengewoon gezonde, zelfbestuivende boom. Regelmatig snoeien en dunnen houdt de appels mooi van maat.</p></details>
+    <a class="more" href="rassen/zoete-winterkroon/">Meer over de Zoete Winterkroon</a>
+    <button class="add" type="button" data-id="zoete-winterkroon" aria-pressed="false">Op mijn lijst</button>
+  </article><h3 class="grp">Perenbomen <span>4 rassen</span></h3><article class="card">
+    <div class="top"><span class="kind">peer</span><span class="origin">Boulogne-sur-Mer, ca. 1820</span></div>
+    <h3>Beurré Hardy</h3>
+    <p class="taste">Middelgrote tot grote, roestbruine handpeer. Smeltend zacht, sappig, zoetzuur en zeer aromatisch.</p>
+    <div class="kal" aria-label="Pluk eind september · eetbaar tot eind oktober">
+      <div class="track">
+        <span class="bar" style="left:20.000000000000007%;width:12.222222222222214%"></span>
+        <span class="dot" style="left:20.000000000000007%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk eind september · eetbaar tot eind oktober</span>
+    </div>
+    <div class="stams"><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een grote, lekkere handpeer, rond 1820 gekweekt door Bollet in Boulogne-sur-Mer. In het Noorden gaf dit ras goede resultaten. Een gezonde boom met een vrij steile groei, geschikt voor alle grondsoorten. Hard geplukt is het ook een goede stoofpeer die bij het koken roze kleurt.</p></details>
+    <a class="more" href="rassen/beurre-hardy/">Meer over de Beurré Hardy</a>
+    <button class="add" type="button" data-id="beurre-hardy" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">peer</span><span class="origin">Ook: Noord-Hollandse Suikerpeer</span></div>
+    <h3>Koningspeer</h3>
+    <p class="taste">Tamelijk kleine tot middelgrote, buikige zomerpeer, groen tot geelgroen met wat rood. Zoet.</p>
+    <div class="kal" aria-label="Pluk en eetbaar begin augustus">
+      <div class="track">
+        <span class="bar" style="left:1.1111111111111072%;width:5.555555555555555%"></span>
+        <span class="dot" style="left:1.1111111111111072%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk en eetbaar begin augustus</span>
+    </div>
+    <div class="stams"><span class="stam">Laagstam <b>€ 20</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een zeer vroege zomerpeer. Elders heet hij Noord-Hollandse Suikerpeer of Dubbele Franse Suikerpeer, maar in het Noorden kennen veel mensen hem als Koningspeer of gewoon Suikerpeer, en hij staat er nog vaak als forse oude boom. Groen geplukt is het ook een goede stoofpeer. Een zeer gezonde boom met een steile groei.</p></details>
+    <a class="more" href="rassen/koningspeer/">Meer over de Koningspeer</a>
+    <button class="add" type="button" data-id="koningspeer" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">peer</span><span class="origin">Australië</span></div>
+    <h3>Packham’s Triumph</h3>
+    <p class="taste">Grote, zachte en sappige handpeer met een zoete smaak.</p>
+    <div class="kal" aria-label="Pluk september – oktober · eetbaar tot december">
+      <div class="track">
+        <span class="bar" style="left:20.000000000000007%;width:34.44444444444444%"></span>
+        <span class="dot" style="left:20.000000000000007%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk september – oktober · eetbaar tot december</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Gekweekt in Australië door Charles Packham en van daar naar Europa gekomen. Geliefd om de combinatie van grootte en sappigheid, en goed thuis in een koeler klimaat. Een groeikrachtige boom met een brede kroon en een betrouwbare drager.</p></details>
+    <a class="more" href="rassen/packhams-triumph/">Meer over de Packham’s Triumph</a>
+    <button class="add" type="button" data-id="packhams-triumph" aria-pressed="false">Op mijn lijst</button>
+  </article><article class="card">
+    <div class="top"><span class="kind">peer</span><span class="origin">Oud Nederlands ras</span></div>
+    <h3>Winterrietpeer</h3>
+    <p class="taste">Middelgrote tot grote, buikige stoofpeer, grauw- tot geelbruin. Zoet, zeer aromatisch en kookt rozerood.</p>
+    <div class="kal" aria-label="Pluk half oktober · eetbaar tot februari">
+      <div class="track">
+        <span class="bar" style="left:27.77777777777778%;width:48.88888888888889%"></span>
+        <span class="dot" style="left:27.77777777777778%"></span>
+      </div>
+      <div class="months" aria-hidden="true"><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span><span>jan</span><span>feb</span><span>mrt</span><span>apr</span></div>
+      <span class="caption">Pluk half oktober · eetbaar tot februari</span>
+    </div>
+    <div class="stams"><span class="stam">Halfstam <b>€ 35</b></span></div>
+    <details><summary>Het verhaal</summary><p>Een zeer oud Nederlands ras en een uitstekende stoofpeer. De naam komt van de manier waarop de peren vroeger werden bewaard: ’s winters in kuilen op rieten matten. Een sterke, gezonde boom van gemiddelde grootte met hangende takken.</p></details>
+    <a class="more" href="rassen/winterrietpeer/">Meer over de Winterrietpeer</a>
+    <button class="add" type="button" data-id="winterrietpeer" aria-pressed="false">Op mijn lijst</button>
+  </article></div>
       <p class="empty" id="empty" hidden>Geen rassen bij dit filter.</p>
       <div class="pollinate">
         <h3>Bestuiving</h3>
-        <p>De meeste appel- en perenrassen dragen pas goed vrucht als er een ander ras van dezelfde soort in de buurt bloeit. Staan er bij jou of de buren geen andere appel- of perenbomen, kies dan twee verschillende rassen. Zoete Winterkroon en Bloemzoete zijn zelfbestuivend. Bramley’s Seedling is triploïde: hij bestuift zelf slecht en heeft twee andere rassen in de buurt nodig. Twijfel je? Vraag het gerust, dan denk ik mee.</p>
+        <p>De meeste appel- en perenrassen dragen pas goed vrucht als er een ander ras van dezelfde soort in de buurt bloeit. Staan er bij jou of de buren geen andere appel- of perenbomen, kies dan twee verschillende rassen. Zoete Winterkroon en Bloemzoete zijn zelfbestuivend. De Zedeling (Bramley’s Seedling) is triploïde: hij bestuift zelf slecht en heeft twee andere rassen in de buurt nodig. Ook de Notarisappel is geen goede bestuiver voor andere rassen; zet er daarom twee andere appelrassen bij. Glorie van Holland heeft zelf een bestuiver nodig, maar bloeit halverwege het seizoen en is juist een goede bestuiver voor andere rassen. Willem III plant je het best samen met een ander ras, bijvoorbeeld de Groninger Kroon. Twijfel je? Vraag het gerust, dan denk ik mee.</p>
       </div>
-      <p class="source">De rasbeschrijvingen zijn gebaseerd op <i>Oude fruitrassen in Noord-Nederland</i> van de Noordelijke Pomologische Vereniging (8e druk, 2010).</p>
+      <p class="source">De rasbeschrijvingen zijn gebaseerd op <i>Oude fruitrassen in Noord-Nederland</i> van de Noordelijke Pomologische Vereniging (8e druk, 2010) en <i>Groninger Kroon, Atlas van Groninger appelrassen</i> van Rogier Verhagen.</p>
     </div>
   </section>
 
@@ -524,6 +922,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <div><strong>€ 35</strong> <span>halfstam, tweejarig</span></div>
         <div><strong>€ 20</strong> <span>laagstam, eenjarig</span></div>
       </div>
+    </div>
+  </section>
+
+  <section id="cadeau">
+    <div class="wrap">
+      <span class="eyebrow">Een cadeau dat blijft groeien</span>
+      <h2>Een fruitboom als cadeau</h2>
+      <p class="lead" style="margin-top:14px">Op zoek naar een cadeau-idee voor een jubileum, afscheid, verjaardag of een andere bijzondere gelegenheid? Een oude appelboom of perenboom is een cadeau met een verhaal, dat elk jaar weer bloeit en vrucht draagt.</p>
+      <div class="why">
+        <div><h3>Jubileum</h3><p>Een ras met een lange geschiedenis past bij jaren trouw, bijvoorbeeld de Groninger Kroon of de Zoete Winterkroon, allebei rond 1870–1875 ontstaan in Noordbroek.</p></div>
+        <div><h3>Afscheid of pensioen</h3><p>Een halfstam gaat generaties mee. Een blijvende herinnering in de tuin, elk najaar weer goed voor een mand appels.</p></div>
+        <div><h3>Verjaardag</h3><p>Kies een streekras uit de buurt van de jarige, zoals de Judine uit Eelde of de Schone van Iephof uit Bergum.</p></div>
+        <div><h3>Nieuw huis of geboorte</h3><p>Een laagstam past ook in een kleine tuin en draagt doorgaans al snel vrucht. Een boom die meegroeit met het huis of het kind.</p></div>
+      </div>
+      <div class="ctas" style="margin-top:32px"><a class="btn primary" href="cadeau/">Meer over een boom als cadeau</a><a class="btn" href="?cadeau=1#contact">Boom als cadeau aanvragen</a></div>
     </div>
   </section>
 
@@ -554,6 +967,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
           </div>
           <div class="prog" id="fProg" style="padding:0 18px 16px"></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vragen">
+    <div class="wrap">
+      <span class="eyebrow">Veelgestelde vragen</span>
+      <h2>Een fruitboom kopen in het Noorden</h2>
+      <div class="faq">
+        <details><summary>Waar kan ik een oude appelboom of perenboom kopen in Groningen, Drenthe of Friesland?</summary><p data-faq="0">Bij mij in Peize, net onder de stad Groningen. Ik kweek appelbomen en perenbomen van oude rassen die bij het Noorden horen. Je haalt de bomen op in Peize, op een moment dat we samen afspreken.</p></details>
+        <details><summary>Wat kost een fruitboom?</summary><p data-faq="1">Een halfstam fruitboom (tweejarig) kost € 35, een laagstam (eenjarig) € 20.</p></details>
+        <details><summary>Wanneer plant je een appelboom of perenboom?</summary><p data-faq="2">Van november tot en met maart, als de boom in winterrust is. Dan slaat hij het best aan. Na maart moet je wachten tot november.</p></details>
+        <details><summary>Welke fruitboom past in een kleine tuin?</summary><p data-faq="3">Kies dan een laagstam. Die wordt ongeveer 2,5 tot 3 meter hoog, is makkelijk te plukken en draagt doorgaans eerder vrucht. Een halfstam wordt 4 tot 6 meter en past beter in een grote tuin, op een erf of in een boomgaard.</p></details>
+        <details><summary>Heb ik twee appelbomen of perenbomen nodig?</summary><p data-faq="4">Meestal wel. De meeste rassen dragen pas goed vrucht als er een ander ras van dezelfde soort in de buurt bloeit, ook bij de buren. Zoete Winterkroon en Bloemzoete zijn zelfbestuivend. Twijfel je, vraag het gerust.</p></details>
+        <details><summary>Kan ik een fruitboom als cadeau geven?</summary><p data-faq="6">Ja, een oude appelboom of perenboom is een mooi cadeau voor een jubileum, afscheid, verjaardag, bruiloft of nieuw huis. Vertel in je aanvraag voor wie de boom is en waar hij komt te staan, dan denk ik mee over een passend ras met een verhaal.</p></details>
+        <details><summary>Welke rassen komen echt uit Groningen, Drenthe of Friesland?</summary><p data-faq="5">Streekrassen uit het Noorden in mijn assortiment zijn de Groninger Pippeling, Judine, Veendammer Glorie, Rode Pippeling, Valkappel, Schone van Iephof, Willem III, Zoete Winterkroon, Groninger Kroon en de Woudbloem Renet. Daarnaast kweek ik oude rassen die hier van oudsher veel zijn geteeld.</p></details>
       </div>
     </div>
   </section>
@@ -625,14 +1054,14 @@ const RASSEN = [
   verhaal:"Een plaatselijk ras uit Eelde. Rond 1875 opgegroeid uit een pitje dat de jonge Judine Arends-Arends had geplant, en naar haar vernoemd. Het ras werd teruggevonden in een tuin aan de Esweg in Eelde: Gerrit Bazuin had als jongeman bij kwekerij Arends gewerkt en een ent mee naar huis genomen. In 1994 zijn van die ruim tachtig jaar oude boom weer enten gehaald. Groeit van oudsher op zandgrond."},
  {id:"veendammer-glorie",naam:"Veendammer Glorie",soort:"appel",herkomst:"Winschoten, ca. 1930",noord:true,stam:["halfstam"],pluk:10.3,start:10.3,tot:13.9,cap:"Pluk oktober · eetbaar tot januari",
   smaak:"Grote tot zeer grote gele appel met een fraaie, roodgestreepte blos. Goed van smaak.",
-  verhaal:"Rond 1930 gekweekt door boomkweker Kuiper uit Winschoten, als kruising van Bramley’s Seedling en Groninger Kroon. De boom groeit in het begin flink en wordt een middelgrote, mooi gevormde boom. De schil is wat teer, dus pluk de appels met zorg. Goed te telen op zand- en veengrond."},
- {id:"glorie-van-holland",naam:"Glorie van Holland",soort:"appel",herkomst:"Geteeld in het Noorden",noord:false,stam:["halfstam"],pluk:10.2,start:10.2,tot:13.5,cap:"Pluk eerste helft oktober · eetbaar tot half januari",
+  verhaal:"Rond 1930 gekweekt door boomkweker Kuiper uit Winschoten, als kruising van de Zedeling (Bramley’s Seedling) en de Groninger Kroon. De boom groeit in het begin flink en wordt een middelgrote, mooi gevormde boom. De schil is wat teer, dus pluk de appels met zorg. Goed te telen op zand- en veengrond."},
+ {id:"glorie-van-holland",best:"Goede bestuiver",naam:"Glorie van Holland",soort:"appel",herkomst:"Geteeld in het Noorden",noord:false,stam:["halfstam"],pluk:10.2,start:10.2,tot:13.5,cap:"Pluk eerste helft oktober · eetbaar tot half januari",
   smaak:"Middelgrote, sappige handappel, lichtgeel met veel oranje en rode strepen aan de zonkant. Zachtzuur, doet denken aan Elstar.",
   verhaal:"Een prima handappel die regelmatig en goed draagt. De boom blijft klein, wat hem geschikt maakt voor een gewone tuin. Hij voelt zich het best op zandgrond."},
  {id:"notarisappel",naam:"Notarisappel",soort:"appel",herkomst:"Lunteren, ca. 1890",noord:false,stam:["halfstam","laagstam"],pluk:10.2,start:10.2,tot:13.9,cap:"Pluk eerste helft oktober · eetbaar tot januari",
   smaak:"Grote, fraaie hand- en moesappel met een wat vettige schil. Lichtzuur en rijk aan vitamine C.",
   verhaal:"Rond 1890 gewonnen door notaris Van den Ham in Lunteren, vermoedelijk uit een zaailing van de Princesse Noble. De appels verschillen nogal in vorm en kleur en zijn direct na de pluk al lekker. Een sterke groeier met een grote, brede kroon die het best gedijt op droge, goed ontwaterde grond. Op zandgrond kleuren de appels het mooist."},
- {id:"bramleys-seedling",best:"Triploïde: 2 bestuivers nodig",naam:"Bramley’s Seedling (Zedeling)",soort:"appel",herkomst:"Engeland, vóór 1813",noord:false,stam:["halfstam"],pluk:10.6,start:10.6,tot:16.2,cap:"Pluk tweede helft oktober · eetbaar tot begin april",
+ {id:"bramleys-seedling",best:"Triploïde: 2 bestuivers nodig",naam:"Zedeling (Bramley’s Seedling)",soort:"appel",herkomst:"Engeland, vóór 1813",noord:false,stam:["halfstam"],pluk:10.6,start:10.6,tot:16.2,cap:"Pluk tweede helft oktober · eetbaar tot begin april",
   smaak:"Grote tot zeer grote groene appel. Een onovertroffen moesappel en na lang bewaren ook een handappel.",
   verhaal:"Vóór 1813 gevonden door Betty Brailsford in haar tuin in Southwell, Nottinghamshire. In Groningen en Drenthe heet hij van oudsher Sedeling of Zedeling, en in Noord-Nederland komt hij nog regelmatig voor. Een zeer sterke, gezonde boom die zelfs op schrale grond goed groeit en vroeg en regelmatig draagt. Hij is triploïde en heeft twee andere appelrassen in de buurt nodig voor bestuiving. Als halfstam wordt het een flinke boom die wat ruimte vraagt."},
  {id:"bloemzoete",best:"Zelfbestuivend",naam:"Bloemzoete",soort:"appel",herkomst:"Oud Nederlands ras",noord:false,stam:["halfstam"],pluk:9.8,start:9.8,tot:12.9,cap:"Pluk eind september · eetbaar tot december",
@@ -671,14 +1100,15 @@ const RASSEN = [
  {id:"groninger-kroon",naam:"Groninger Kroon",soort:"appel",herkomst:"Noordbroek (Gr.), ca. 1875",noord:true,stam:["laagstam"],pluk:10.5,start:10.5,tot:15.9,cap:"Pluk half oktober · eetbaar tot maart",
   smaak:"Kleine tot middelgrote, wat langwerpige appel, groen met rode vlekken en strepen. Vast, zacht zuur met een goed aroma en bijzonder rijk aan vitamine C.",
   verhaal:"Ook Zure Kroon genoemd. Omstreeks 1875 gevonden door S.H. Brouwer in Noordbroek, in de tuin van de familie Engels, en vernoemd naar zijn vrouw Jantje Kroon. Hij was zeer gewild in het Noorden en werd ook veel aangeplant in de IJsselstreek en de Betuwe. Een regelmatige drager die geen bijzondere eisen aan de grond stelt. Samen met Zoete Kroon en Noorderkroon hoort hij bij het Groningse rijtje kronen."},
- {id:"woudbloemreinet",naam:"Woudbloemreinet",soort:"appel",herkomst:"",noord:false,stam:["laagstam"],tot:null,
-  smaak:"Beschrijving volgt binnenkort.",verhaal:""},
+ {id:"woudbloemreinet",naam:"Woudbloem Renet",soort:"appel",herkomst:"Woudbloem (Gr.), jaren tachtig",noord:true,stam:["laagstam"],pluk:9.6,start:9.6,tot:10.9,cap:"Pluk september – oktober",
+  smaak:"Middelgrote, stevige en vrij harde appel met een rode blos, een beetje zoals een goudrenet. Friszuur en aangenaam van smaak.",
+  verhaal:"Een jong Gronings ras. In de jaren tachtig zag pomoloog Lucas Duijts uit Noordbroek een appelzaailing opkomen tussen de struiken bij het natuurgebied in Woudbloem, waar zijn schapen graasden. Toen er een paar jaar later appels aan kwamen, bleken ze erg lekker, en in de literatuur kon hij het ras nergens terugvinden: een nieuwe soort. Hij plantte het boompje over naar zijn eigen boomgaard en noemde het naar de vindplaats. Inmiddels staat er in bijna elke tuin in Woudbloem een. Een gezonde, snelle en forse groeier die op elke grond goed doet. Een handappel die ook uitstekend is voor appelmoes, want bij het koken valt hij mooi uiteen. Als laagstam blijft de boom veel kleiner dan de forse bomen die je in oude boomgaarden ziet."},
  {id:"beurre-hardy",naam:"Beurré Hardy",soort:"peer",herkomst:"Boulogne-sur-Mer, ca. 1820",noord:false,stam:["laagstam"],pluk:9.8,start:9.8,tot:10.9,cap:"Pluk eind september · eetbaar tot eind oktober",
   smaak:"Middelgrote tot grote, roestbruine handpeer. Smeltend zacht, sappig, zoetzuur en zeer aromatisch.",
   verhaal:"Een grote, lekkere handpeer, rond 1820 gekweekt door Bollet in Boulogne-sur-Mer. In het Noorden gaf dit ras goede resultaten. Een gezonde boom met een vrij steile groei, geschikt voor alle grondsoorten. Hard geplukt is het ook een goede stoofpeer die bij het koken roze kleurt."},
- {id:"noord-hollandse-suikerpeer",naam:"Noord-Hollandse Suikerpeer",soort:"peer",herkomst:"In het Noorden: Koningspeer",noord:false,stam:["laagstam"],pluk:8.1,start:8.1,tot:8.6,cap:"Pluk en eetbaar begin augustus",
+ {id:"koningspeer",naam:"Koningspeer",soort:"peer",herkomst:"Ook: Noord-Hollandse Suikerpeer",noord:false,stam:["laagstam"],pluk:8.1,start:8.1,tot:8.6,cap:"Pluk en eetbaar begin augustus",
   smaak:"Tamelijk kleine tot middelgrote, buikige zomerpeer, groen tot geelgroen met wat rood. Zoet.",
-  verhaal:"Een zeer vroege zomerpeer, ook Dubbele Franse Suikerpeer genoemd. In het Noorden kennen veel mensen hem als Koningspeer of gewoon Suikerpeer, en hij staat er nog vaak als forse oude boom. Groen geplukt is het ook een goede stoofpeer. Een zeer gezonde boom met een steile groei."},
+  verhaal:"Een zeer vroege zomerpeer. Elders heet hij Noord-Hollandse Suikerpeer of Dubbele Franse Suikerpeer, maar in het Noorden kennen veel mensen hem als Koningspeer of gewoon Suikerpeer, en hij staat er nog vaak als forse oude boom. Groen geplukt is het ook een goede stoofpeer. Een zeer gezonde boom met een steile groei."},
 ];
 
 const MONTHS=["aug","sep","okt","nov","dec","jan","feb","mrt","apr"];
@@ -690,6 +1120,7 @@ function load(){try{return JSON.parse(localStorage.getItem("hfnl-lijst")||"[]")}
 function save(){try{localStorage.setItem("hfnl-lijst",JSON.stringify(list))}catch(e){}}
 const byId=id=>RASSEN.find(r=>r.id===id);
 let list=load().filter(x=>byId(x.id)).map(x=>({...x,stam:byId(x.id).stam.includes(x.stam)?x.stam:byId(x.id).stam[0]}));
+{const q=new URLSearchParams(location.search).get("ras");if(q&&byId(q)&&!list.some(x=>x.id===q)){list.push({id:q,stam:byId(q).stam[0],aantal:1});save();}}
 
 function pct(m){return Math.max(0,Math.min(100,(m-8)/9*100))}
 
@@ -709,6 +1140,7 @@ function card(r){
     </div>`}
     <div class="stams">${r.stam.map(s=>`<span class="stam">${s==="halfstam"?"Halfstam":"Laagstam"} <b>€ ${PRIJS[s]}</b></span>`).join("")}${r.best?`<span class="stam best">${r.best}</span>`:""}</div>
     ${r.verhaal?`<details><summary>Het verhaal</summary><p>${r.verhaal}</p></details>`:""}
+    <a class="more" href="rassen/${r.id}/">Meer over de ${r.naam}</a>
     <button class="add" type="button" data-id="${r.id}" aria-pressed="${inList}">${inList?"Op je lijst ✓":"Op mijn lijst"}</button>
   </article>`;
 }
@@ -716,7 +1148,7 @@ function card(r){
 function render(){
   let rs=RASSEN.filter(r=>filter==="alle"||(filter==="noord"?r.noord:(filter==="halfstam"||filter==="laagstam")?r.stam.includes(filter):r.soort===filter));
   rs.sort((a,b)=>sortBy==="pluk"?(a.start??99)-(b.start??99):sortBy==="bewaar"?(b.tot??0)-(a.tot??0):a.naam.localeCompare(b.naam,"nl"));
-  grid.innerHTML=rs.map(card).join("");
+  grid.innerHTML=[["appel","Appelbomen"],["peer","Perenbomen"]].map(([k,t])=>{const g=rs.filter(r=>r.soort===k);return g.length?`<h3 class="grp">${t} <span>${g.length} ${g.length===1?"ras":"rassen"}</span></h3>`+g.map(card).join(""):""}).join("");
   $("#empty").hidden=rs.length>0;
 }
 
@@ -1012,6 +1444,16 @@ if("IntersectionObserver" in window){
 })();
 
 $("#factCount").textContent=RASSEN.length+" rassen";
+if(new URLSearchParams(location.search).has("cadeau")&&!$("#bericht").value)$("#bericht").value="Ik wil graag een fruitboom als cadeau geven. De gelegenheid is: ";
+{const now=new Date(),y=now.getFullYear(),m=now.getMonth();
+ const today=new Date(y,m,now.getDate());
+ const inSeason=m>=10||m<=2;
+ const end=new Date(m>=10?y+1:y,2,31);
+ const days=Math.round((end-today)/864e5)+1;
+ const t=$("#seasonTxt"),k=$("#seasonHd");
+ if(inSeason){k.textContent=days<=31?"Plantseizoen bijna voorbij":"Plantseizoen t/m maart";t.textContent=days<=31?`Nog ${days===1?"1 dag":days+" dagen"} om te planten`:`Nog ${days} dagen om te planten`;}
+ else{k.textContent="Plantseizoen vanaf november";t.textContent="Reserveer alvast je bomen";}
+}
 $("#nLaag").textContent=RASSEN.filter(r=>r.stam.includes("laagstam")).length;
 render();renderList();
 </script>
