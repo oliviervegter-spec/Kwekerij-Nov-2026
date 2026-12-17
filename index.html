@@ -85,7 +85,7 @@ nav.main a.on{background:var(--ink);color:var(--bg)}
 .listlink{font-family:var(--mono);font-size:.85rem;border:1.5px solid var(--accent);color:var(--accent)!important;margin-left:6px}
 .listlink b{color:inherit}
 section{scroll-margin-top:84px}
-.seasonpill{display:inline-flex;flex-direction:column;gap:1px;text-decoration:none;color:var(--ink);border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--paper));padding:.35em .9em .4em;border-radius:0 6px 6px 0;line-height:1.2;flex-shrink:0}
+.seasonpill{display:inline-flex;flex-direction:column;justify-content:center;gap:1px;text-decoration:none;color:var(--ink);border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--paper));padding:.35em .9em .4em;border-radius:0 6px 6px 0;line-height:1.2;flex-shrink:0}
 .seasonpill .sp-k{font-family:var(--display);font-weight:400;font-size:1.1rem;color:var(--accent);white-space:nowrap}
 .seasonpill .sp-v{font-size:.85rem;color:var(--muted);white-space:nowrap}
 .seasonpill:hover .sp-k{text-decoration:underline;text-underline-offset:3px}
@@ -395,7 +395,7 @@ footer{background:#d9e8cf}
       <a href="#contact">Contact</a>
       <a class="listlink" href="#contact">Mijn lijst <b id="count">0</b></a>
     </nav>
-    <a class="seasonpill" id="seasonPill" href="#contact" title="Fruitbomen plant je in de winterrust, van november tot en met maart"><strong class="sp-k" id="seasonHd">Plantseizoen t/m maart</strong><span class="sp-v" id="seasonTxt">Reserveer op tijd</span></a>
+    <a class="seasonpill" id="seasonPill" href="#contact" title="Fruitbomen plant je in de winterrust, van november tot en met maart"><strong class="sp-k" id="seasonHd">Plantseizoen t/m maart</strong></a>
   </div>
 </header>
 
@@ -1446,13 +1446,9 @@ if("IntersectionObserver" in window){
 $("#factCount").textContent=RASSEN.length+" rassen";
 if(new URLSearchParams(location.search).has("cadeau")&&!$("#bericht").value)$("#bericht").value="Ik wil graag een fruitboom als cadeau geven. De gelegenheid is: ";
 {const now=new Date(),y=now.getFullYear(),m=now.getMonth();
- const today=new Date(y,m,now.getDate());
  const inSeason=m>=10||m<=2;
- const end=new Date(m>=10?y+1:y,2,31);
- const days=Math.round((end-today)/864e5)+1;
- const t=$("#seasonTxt"),k=$("#seasonHd");
- if(inSeason){k.textContent=days<=31?"Plantseizoen bijna voorbij":"Plantseizoen t/m maart";t.textContent=days<=31?`Nog ${days===1?"1 dag":days+" dagen"} om te planten`:`Nog ${days} dagen om te planten`;}
- else{k.textContent="Plantseizoen vanaf november";t.textContent="Reserveer alvast je bomen";}
+ const k=$("#seasonHd");
+ k.textContent=inSeason?(m===2?"Plantseizoen bijna voorbij":"Plantseizoen t/m maart"):"Plantseizoen vanaf november";
 }
 $("#nLaag").textContent=RASSEN.filter(r=>r.stam.includes("laagstam")).length;
 render();renderList();
