@@ -2,9 +2,10 @@
 titel: Twee kronen uit Noordbroek: de appels van Jantje Kroon
 slug: twee-kronen-uit-noordbroek
 datum: 2026-11-27
-samenvatting: De Groninger Kroon en de Zoete Winterkroon komen allebei uit Noordbroek en zijn naar dezelfde vrouw vernoemd. Het verhaal achter twee van de bekendste appels uit Groningen.
+samenvatting: De Groninger Kroon en de Zoete Winterkroon komen allebei uit Noordbroek en zouden naar dezelfde vrouw zijn vernoemd. Het verhaal achter twee van de bekendste appels uit Groningen.
 bronnen:
 - Noordelijke Pomologische Vereniging, *Oude fruitrassen in Noord-Nederland* (8e druk, 2010)
+- Rogier Verhagen, *Atlas van Groninger appelrassen*
 - Centrum voor Genetische Bronnen Nederland, rasgegevens Zoete Kroon (GEN033) | https://cgngenis.wur.nl/accessiondetails/GEN033
 - Rasbeschrijving Groninger Kroon (WUR Bibliotheek, Fruithof) | https://library.wur.nl/speccol/fruithof/fruit/App/Tekst/AppT27.htm
 - Groninger Kroon in *Onze appels* van De Greeff (WUR Bibliotheek) | https://library.wur.nl/speccol/fruitvrij/onzeappels/Appels/Groninger%20Kroon.htm
@@ -17,7 +18,9 @@ Wie in Groningen naar oude appelrassen vraagt, hoort al snel het woord "kroon". 
 
 Beide appels komen uit Noordbroek, in het oosten van Groningen, en beide werden gevonden door dezelfde man: S.H. Brouwer. Rond 1870 vond hij in de tuin van mevrouw Van der Molen-Stelmaker een zoete appel die hem opviel. Een paar jaar later, omstreeks 1875, vond hij in de tuin van de familie Engels een tweede bijzondere appel, dit keer een frisse, zure.
 
-Brouwer noemde ze allebei naar zijn vrouw: Jantje Kroon. Zo kreeg Groningen een zoete en een zure kroon. Snel ging het overigens niet: de zoete kroon kwam pas zo'n twintig jaar na de vondst in de handel.
+Volgens de Noordelijke Pomologische Vereniging noemde Brouwer ze allebei naar zijn vrouw: Jantje Kroon. Zo kreeg Groningen een zoete en een zure kroon. Snel ging het overigens niet: de zoete kroon kwam pas zo'n twintig jaar na de vondst in de handel.
+
+Bij dat mooie verhaal over de naam hoort wel een kanttekening. Rogier Verhagen noemt het in zijn *Atlas van Groninger appelrassen* een fabeltje: Brouwers vrouw heette volgens hem Grietje Jager. Hij denkt dat de naam komt van de tapse vorm van de Groninger Kroon, die lijkt op die van de [Princesse Noble](../../rassen/princesse-noble/), in het Noorden ook Franse Kroon genoemd.
 
 ## De zure kroon: Groninger Kroon
 
