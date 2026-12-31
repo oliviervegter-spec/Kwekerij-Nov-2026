@@ -133,7 +133,9 @@ s=open(page).read()
 kort=lambda d:re.sub(r"-?\d+\.\d+",lambda m:"%d"%round(float(m[0])),d)
 mini='<!--KAART-MINI--><a class="kaartmini" href="#herkomst" aria-label="Naar de kaart met de herkomst van de rassen"><svg viewBox="-6 -4 806 534" aria-hidden="true">'
 mini+="".join(f'<path class="pv pv{i}" d="{kort(prov[n])}"/>' for i,n in enumerate(("Fryslân","Groningen","Drenthe")))
-mini+="".join('<circle class="pt" cx="%s" cy="%s" r="13"/>'%px(*q[2]) for q in PL)+kw(False,2)+'</svg></a><!--/KAART-MINI-->'
+mini+=vlek+"".join('<circle class="st" cx="%s" cy="%s" r="6"/>'%px(*c) for c in ((233900,582000),(233900,556600)))
+mini+="".join('<circle class="lk" cx="%s" cy="%s" r="12"/>'%((700,222) if q[0]=="D" else q[3] or px(*q[2])) for q in PK+TE)
+mini+="".join('<circle class="pt" cx="%s" cy="%s" r="12"/>'%px(*q[2]) for q in PL)+kw(False,2)+'</svg></a><!--/KAART-MINI-->'
 s,nm=re.subn(r'<!--KAART-MINI-->.*?<!--/KAART-MINI-->',lambda m:mini,s,flags=re.S)
 if nm!=1: sys.exit("Markering <!--KAART-MINI--> niet gevonden in index.html")
 s=re.sub(r'<!--KAART-->.*?<!--/KAART-->\n','',s,flags=re.S)
