@@ -67,6 +67,7 @@ EXTRA = """<style id="blog-css">
 .kaart p{color:var(--muted);margin:0}
 .kaart .lees{color:var(--accent);font-weight:700}
 .kaart:hover h2{text-decoration:underline;text-underline-offset:3px}
+.others a.kaart{display:grid;border-radius:24px;padding:24px}
 </style>"""
 
 def head(fonts, styles, titel, desc, url, depth, og_type, ld):
