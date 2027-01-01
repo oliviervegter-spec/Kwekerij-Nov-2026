@@ -1376,6 +1376,12 @@ const youngStock=x=>`${roots(x)}<path class="bark" d="M${x-7.5} 204 L${x-6.5} 11
   <path class="heart" d="M${x-5.2} 114 L${x+5.2} 100.5 L${x+6.5} 98 L${x-6.5} 116Z"/>
   ${[150,166,182].map((y,k)=>`<path class="lent" d="M${x+(k%2?-4:2)} ${y} h3"/>`).join("")}${bud(x+6.5,136,-30,.9)}${bud(x-6.5,160,210,.8)}`;
 
+/* geënt boompje van opzij: onderstam, entplek met tape en het stukje enthout */
+const entBasis=`${G}${grass}${roots(200)}${limb([200,200],[201,172],[200,144],13,11)}<path class="bark" d="M194.8 146 L195.6 90 L204.4 84 L205.2 146Z"/><rect class="tape" x="193" y="139" width="14" height="15" rx="2"/>`;
+/* blad dat op zijn eigen plek uitgroeit */
+const leafIn=(x,y,ang,len,dl)=>`<g transform="translate(${x} ${y}) rotate(${ang})">${leaf(0,0,0,len,`class="a-grow" style="--o:0% 50%;--d:${dl}s"`)}</g>`;
+const graftKnob=x=>`<ellipse class="wood" cx="${x+1}" cy="186" rx="7.5" ry="4.5"/>`;
+
 const ENTEN=[
  ["In de winter knip ik enthout van de moederboom: eenjarige scheuten van het oude ras, met goede knoppen.",
   `${motherBranch}
@@ -1394,21 +1400,34 @@ const ENTEN=[
    ${callout(184,112,232,84,"groeilagen",1.7,"lbl-g")}<text class="lbl-g a-in" ${d(1.7)} x="236" y="102">raken elkaar</text>`],
  ["Ik wikkel de entplek strak in met biologisch afbreekbare tape. Die houdt alles stevig op zijn plek, sluit de wond af en vergaat vanzelf.",
   `<rect class="zoom" x="0" y="0" width="400" height="260"/>${STOCK}${scion()}${tapeBands(.1)}${callout(190,120,236,120,"afbreekbare tape",1)}`],
- ["In het voorjaar lopen de knoppen uit. Het oude ras groeit verder op de wortels van de onderstam.",
-  `${G}${grass}${roots(200)}${limb([200,200],[201,160],[200,128],13,10.5)}
-   <rect class="tape" x="193" y="138" width="14" height="14" rx="2"/>
-   ${limb([200,130],[201,100],[200,74],10,7)}${bud(204,96,-30,.8)}
-   ${limb([203,78],[214,50],[210,18],4.5,1.5,"wood a-grow",'style="--o:0% 100%;--d:.3s"')}
-   ${leaf(212,52,-20,24,'class="a-grow" style="--o:0% 50%;--d:.8s"')}${leaf(209,34,200,22,'class="a-grow" style="--o:0% 50%;--d:1s"')}${leaf(211,20,-60,18,'class="a-grow" style="--o:0% 50%;--d:1.2s"')}
-   ${limb([197,104],[184,90],[176,72],3.5,1.3,"wood a-grow",'style="--o:100% 100%;--d:.6s"')}${leaf(180,80,200,20,'class="a-grow" style="--o:0% 50%;--d:1.3s"')}
-   ${callout(194,146,120,150,"entplek",1.5)}`]
+ ["In het voorjaar lopen de knoppen van het enthout uit. Let op het bovenste oog: dat groeit het sterkst.",
+  `${entBasis}${bud(197,111,215,.9)}${bud(203,129,-35,.9)}${bud(203,92,-35,1.15)}
+   <circle class="cut-hl a-draw" ${d(.4)} pathLength="1" cx="207" cy="89" r="12"/>
+   ${callout(219,86,256,72,"bovenste oog",.8,"lbl-a")}
+   ${leafIn(210,86,-62,17,2)}${leafIn(210,87,-18,15,2.3)}
+   ${leafIn(190,106,215,9,2.8)}${leafIn(210,124,-35,9,3)}
+   ${callout(194,147,140,147,"entplek",1.2)}`],
+ ["De scheut uit het bovenste oog groeit recht omhoog. Die scheut wordt de nieuwe stam. De scheuten eronder blijven kleiner.",
+  `${entBasis}
+   ${limb([197,111],[186,106],[180,94],3,1.1,"wood a-grow",'style="--o:100% 100%;--d:.4s"')}${leafIn(180,94,215,13,1.2)}
+   ${limb([203,129],[213,124],[218,113],2.8,1,"wood a-grow",'style="--o:0% 100%;--d:.5s"')}${leafIn(218,113,-40,13,1.3)}
+   ${limb([202,94],[212,70],[203,12],6.5,1.8,"wood a-grow",'style="--o:0% 100%;--d:.3s"')}
+   ${leafIn(207,66,-20,21,1)}${leafIn(206,50,200,21,1.2)}${leafIn(205,34,-30,19,1.4)}${leafIn(203,15,-80,11,1.6)}
+   <path class="good a-draw" ${d(2)} pathLength="1" d="M202 94 Q212 70 203 12"/>
+   ${callout(203,92,150,78,"bovenste oog",1.6,"lbl-a")}${callout(208,57,256,46,"de nieuwe stam",2.6,"lbl-g")}`],
+ ["Een paar jaar later is die ene scheut de stam, met de kroon erop. Alles boven de entplek is het oude ras, de wortels zijn van de onderstam.",
+  `${G}${grass}<g class="a-in">${roots(200)}${limb([200,200],[203,140],[200,24],14,2.6)}${graftKnob(200)}
+   ${[[[201,98],[184,86],[160,70]],[[201,90],[220,78],[244,62]],[[201,72],[188,60],[174,44]],[[201,64],[214,54],[226,38]]].map(([a,c,b])=>limb(a,c,b,4.6,1.5)).join("")}</g>
+   ${[[160,70,200],[172,78,120],[184,86,230],[244,62,-20],[232,70,40],[220,78,-60],[174,44,215],[184,56,130],[226,38,-35],[216,52,30],[200,26,-90],[201,40,-25],[201,48,205]].map(([x,y,r],k)=>leafIn(x,y,r,15,.5+k*.06)).join("")}
+   <path class="good a-draw" ${d(1.5)} pathLength="1" d="M201 168 Q203 124 200 26"/>
+   <circle class="cut-hl a-draw" ${d(1.3)} pathLength="1" cx="201" cy="168" r="9"/>
+   ${callout(210,166,256,152,"hier zat het oog",1.5,"lbl-a")}${callout(204,122,256,112,"de stam",2.4,"lbl-g")}${callout(193,186,140,176,"entplek",.9)}`]
 ];
 
 /* ===== PLANTEN ===== */
 const tree=(x,cls="",extra="")=>`<g class="${cls}" ${extra}>${roots(x)}${limb([x,200],[x+1,140],[x,52],11,3)}
   ${limb([x,104],[x-14,90],[x-34,70],5,1.6)}${limb([x,98],[x+16,84],[x+32,62],5,1.6)}${limb([x,84],[x-8,72],[x-18,56],4,1.4)}
   ${bud(x+3,140,-30,.8)}${bud(x-3,124,210,.8)}</g>`;
-const graftKnob=x=>`<ellipse class="wood" cx="${x+1}" cy="186" rx="7.5" ry="4.5"/>`;
 const hole=`<path class="soil-dark" d="M130 200 L150 244 L262 244 L282 200 Z"/>`;
 const heap=`<path class="soil" d="M300 200 q34 -28 76 0 Z"/>`;
 const stakeP=x=>`<rect class="stake" x="${x-4}" y="70" width="8" height="172" rx="2"/><path class="stake-t" d="M${x-4} 70 L${x} 62 L${x+4} 70Z"/>`;
