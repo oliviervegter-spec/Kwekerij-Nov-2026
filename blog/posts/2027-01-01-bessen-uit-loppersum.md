@@ -1,7 +1,7 @@
 ---
 titel: Bessen onder de appelbomen: hoe Loppersum een fruitdorp werd
 slug: bessen-uit-loppersum
-datum: 2026-12-30
+datum: 2027-01-01
 samenvatting: Rond Loppersum stonden vroeger tientallen hectares fruit: hoge appel-, peren- en pruimenbomen met bessenstruiken eronder. De oogst ging per trein naar het zuiden en per boot naar Engeland. Hoe die teelt opkwam en weer verdween.
 bronnen:
 - Emmy Wagenaar Hummelinck, *De beroemde 'Lopster aalbeerns'*, De Verhalen van Groningen (2019) | https://www.deverhalenvangroningen.nl/alle-verhalen/de-beroemde-lopster-aalbeerns

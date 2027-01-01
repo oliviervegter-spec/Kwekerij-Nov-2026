@@ -1,7 +1,7 @@
 ---
 titel: Wie zorgen er voor oude fruitrassen? Van speurders tot genenbank
 slug: wie-zorgen-voor-oude-fruitrassen
-datum: 2027-01-01
+datum: 2027-01-08
 samenvatting: Oude appel- en perenrassen blijven niet vanzelf bestaan. Een overzicht van de verenigingen, stichtingen en instituten die ze opsporen, bewaren en weer in omloop brengen, van de Speurpom in Groningen tot de genenbank in Wageningen.
 bronnen:
 - Speurpom, *Twintig jaar inventariseren van oude fruitrassen in Groningen*, Pomospost voorjaar 2010 | https://edepot.wur.nl/417132

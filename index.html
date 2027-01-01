@@ -316,6 +316,14 @@ nav.main a.nav-blog .nb-new{font-size:.68rem;font-weight:700;line-height:1;color
 @media (prefers-reduced-motion:reduce){
   .a-draw{stroke-dashoffset:0}.a-out{opacity:.12}.prog span.now i{width:100%}
 }
+.stage .schaduw{fill:#24160a;opacity:.2}
+.stage .steen{fill:#fff;opacity:.16}
+.stage .zode{fill:var(--leaf)}
+.stage .grass{stroke-width:1.4}
+.stage .nerf{stroke:#fff;stroke-width:.5;opacity:.45;fill:none}
+.stage .litteken{stroke:#24160a;stroke-width:1.1;opacity:.45;fill:none;stroke-linecap:round}
+.stage .appel{fill:#b9402f}
+.stage .glans{stroke:#fff;stroke-width:1;opacity:.6;fill:none;stroke-linecap:round}
 .stage .budp{fill:color-mix(in srgb,var(--wood) 75%,var(--ink))}
 .stage .vein{stroke:color-mix(in srgb,var(--leaf) 60%,var(--ink));stroke-width:.8;fill:none}
 .stage .bark{fill:var(--wood)}
@@ -425,7 +433,7 @@ footer{background:#d9e8cf}
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <!--BLOG-HERO--><a class="blogteaser" href="blog/wie-zorgen-voor-oude-fruitrassen/"><span class="bt-ico" aria-hidden="true">&#8220;</span><span><span class="bt-k">Nieuw verhaal</span><span class="bt-t">Wie zorgen er voor oude fruitrassen? Van speurders tot genenbank</span></span><span class="bt-a" aria-hidden="true">Lees &rarr;</span></a><!--/BLOG-HERO-->
+      <!--BLOG-HERO--><a class="blogteaser" href="blog/bessen-uit-loppersum/"><span class="bt-ico" aria-hidden="true">&#8220;</span><span><span class="bt-k">Nieuw verhaal</span><span class="bt-t">Bessen onder de appelbomen: hoe Loppersum een fruitdorp werd</span></span><span class="bt-a" aria-hidden="true">Lees &rarr;</span></a><!--/BLOG-HERO-->
       <div class="hero-text">
         <span class="eyebrow">Fruitboomkwekerij in Peize, bij Groningen</span>
         <h1>Oude appelbomen en perenbomen uit het Noorden, <em>terug in de tuin</em></h1>
@@ -991,7 +999,7 @@ footer{background:#d9e8cf}
       <span class="eyebrow">Verhalen uit de boomgaard</span>
       <h2>Verhalen over oude fruitbomen</h2>
       <p class="lead" style="margin-top:14px">Over de rassen die ik kweek, de mensen die ze vonden en de geschiedenis van de fruitteelt in Nederland.</p>
-      <div class="lijst"><!--BLOG-LATEST--><a class="kaart" href="blog/wie-zorgen-voor-oude-fruitrassen/"><span class="meta">1 januari 2027</span><h2>Wie zorgen er voor oude fruitrassen? Van speurders tot genenbank</h2><p>Oude appel- en perenrassen blijven niet vanzelf bestaan. Een overzicht van de verenigingen, stichtingen en instituten die ze opsporen, bewaren en weer in omloop brengen, van de Speurpom in Groningen tot de genenbank in Wageningen.</p><span class="lees">Lees het verhaal</span></a><a class="kaart" href="blog/bessen-uit-loppersum/"><span class="meta">30 december 2026</span><h2>Bessen onder de appelbomen: hoe Loppersum een fruitdorp werd</h2><p>Rond Loppersum stonden vroeger tientallen hectares fruit: hoge appel-, peren- en pruimenbomen met bessenstruiken eronder. De oogst ging per trein naar het zuiden en per boot naar Engeland. Hoe die teelt opkwam en weer verdween.</p><span class="lees">Lees het verhaal</span></a><a class="kaart" href="blog/de-theorie-achter-enten/"><span class="meta">25 december 2026</span><h2>Waarom een appel geënt wordt: de theorie achter onderstam en ent</h2><p>Uit een appelpit groeit nooit hetzelfde ras. Daarom worden fruitbomen al ruim tweeduizend jaar geënt. Wat er gebeurt als onderstam en enthout samengroeien, waarom elke boom van een ras een kloon is en wat de onderstammen M7 en Pyrodwarf doen.</p><span class="lees">Lees het verhaal</span></a><!--/BLOG-LATEST--></div>
+      <div class="lijst"><!--BLOG-LATEST--><a class="kaart" href="blog/bessen-uit-loppersum/"><span class="meta">1 januari 2027</span><h2>Bessen onder de appelbomen: hoe Loppersum een fruitdorp werd</h2><p>Rond Loppersum stonden vroeger tientallen hectares fruit: hoge appel-, peren- en pruimenbomen met bessenstruiken eronder. De oogst ging per trein naar het zuiden en per boot naar Engeland. Hoe die teelt opkwam en weer verdween.</p><span class="lees">Lees het verhaal</span></a><a class="kaart" href="blog/de-theorie-achter-enten/"><span class="meta">25 december 2026</span><h2>Waarom een appel geënt wordt: de theorie achter onderstam en ent</h2><p>Uit een appelpit groeit nooit hetzelfde ras. Daarom worden fruitbomen al ruim tweeduizend jaar geënt. Wat er gebeurt als onderstam en enthout samengroeien, waarom elke boom van een ras een kloon is en wat de onderstammen M7 en Pyrodwarf doen.</p><span class="lees">Lees het verhaal</span></a><a class="kaart" href="blog/fruitboom-planten-hazen-reeen/"><span class="meta">18 december 2026</span><h2>Een fruitboom planten, en hem beschermen tegen hazen en reeën</h2><p>Het plantseizoen is begonnen. Zo zet je een jonge appel- of perenboom goed in de grond, en zo zorg je dat hazen en reeën er in de winter niet aan beginnen.</p><span class="lees">Lees het verhaal</span></a><!--/BLOG-LATEST--></div>
       <div class="ctas" style="margin-top:28px"><a class="btn" href="blog/">Alle verhalen</a></div>
     </div>
   </section>
@@ -1323,28 +1331,44 @@ $("#copyBtn").addEventListener("click",()=>{
 (function(){
 const f=n=>Math.round(n*10)/10;
 /* getaperde, licht gebogen tak als gevulde vorm */
-function limb(p0,c,p1,w0,w1,cls="wood",extra=""){
-  const L=[],R=[],N=16;
-  for(let k=0;k<=N;k++){
-    const t=k/N,mt=1-t;
-    const x=mt*mt*p0[0]+2*mt*t*c[0]+t*t*p1[0], y=mt*mt*p0[1]+2*mt*t*c[1]+t*t*p1[1];
-    let dx=2*mt*(c[0]-p0[0])+2*t*(p1[0]-c[0]), dy=2*mt*(c[1]-p0[1])+2*t*(p1[1]-c[1]);
-    const l=Math.hypot(dx,dy)||1; dx/=l; dy/=l;
-    const w=(w0+(w1-w0)*Math.pow(t,.85))/2;
-    L.push([x-dy*w,y+dx*w]); R.push([x+dy*w,y-dx*w]);
+const limbs=(p0,c,p1,w0,w1,kraag)=>{
+  const L=[],R=[],S=[],N=18;
+  const mx=p1[0]-p0[0],my=p1[1]-p0[1],kant=(-my*.6+mx)>=0?1:-1; /* schaduw rechts of onder */
+  for(let i=0;i<=N;i++){const t=i/N,u=1-t;
+    const x=u*u*p0[0]+2*u*t*c[0]+t*t*p1[0],y=u*u*p0[1]+2*u*t*c[1]+t*t*p1[1];
+    let dx=2*u*(c[0]-p0[0])+2*t*(p1[0]-c[0]),dy=2*u*(c[1]-p0[1])+2*t*(p1[1]-c[1]);const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;
+    let w=(w0+(w1-w0)*t)/2;if(kraag&&t<.2)w*=1+.75*(1-t/.2)**2;
+    L.push([x-dy*w,y+dx*w]);R.push([x+dy*w,y-dx*w]);S.push([x-dy*w*.3*kant,y+dx*w*.3*kant]);
   }
-  const e=p1, cap=`A${f(w1/2)} ${f(w1/2)} 0 0 1 `;
-  const d="M"+L.map(p=>f(p[0])+" "+f(p[1])).join(" L")+" "+cap+f(R[N][0])+" "+f(R[N][1])+" L"+R.reverse().map(p=>f(p[0])+" "+f(p[1])).join(" L")+"Z";
-  return `<path class="${cls}" ${extra} d="${d}"/>`;
+  const pt=a=>a.map(q=>f(q[0])+" "+f(q[1])).join(" L");
+  const cap=`A${f(w1/2)} ${f(w1/2)} 0 0 0 ${f(R[N][0])} ${f(R[N][1])}`;
+  return ["M"+pt(L)+" "+cap+" L"+pt([...R].reverse())+"Z","M"+pt(kant>0?L:R)+" L"+pt(S.reverse())+"Z"];
+};
+/* stamvoet die vloeiend overgaat in de wortels */
+const wortels=(x,w=13,y=200)=>{const h=w/2,X=v=>f(x+v),Y=v=>f(y+v);
+  const tak=(a,c,b,w0,w1)=>`<path class="wood" d="${limbs([x+a[0],y+a[1]],[x+c[0],y+c[1]],[x+b[0],y+b[1]],w0,w1)[0]}"/>`;
+  return `<g>${tak([-h*1.5,6],[-27,10],[-54,24],6.4,.7)}${tak([h*1.5,6],[26,11],[50,28],6.2,.7)}
+  ${tak([-h*.55,9],[-13,22],[-31,38],5.6,.7)}${tak([h*.55,9],[11,24],[27,41],5.4,.7)}${tak([0,10],[-1,26],[-7,43],5,.7)}
+  ${tak([-29,13],[-40,13],[-50,11],2,.4)}${tak([-36,16],[-42,24],[-45,33],1.9,.4)}${tak([29,15],[40,15],[52,14],2,.4)}${tak([34,18],[37,27],[43,36],1.9,.4)}
+  ${tak([-17,26],[-18,34],[-16,42],1.7,.4)}${tak([14,28],[13,35],[14,43],1.6,.4)}${tak([-2,27],[3,33],[5,42],1.5,.4)}
+  <path class="wood" d="M${X(-h*.8)} ${Y(-26)} C${X(-h)} ${Y(-6)} ${X(-h*1.5)} ${Y(1)} ${X(-h*2.7)} ${Y(5)} L${X(-h*2.5)} ${Y(11)} C${X(-h*1.7)} ${Y(9)} ${X(-h*1.3)} ${Y(11)} ${X(-h*1.15)} ${Y(15)} L${X(-h*.45)} ${Y(17)} L${X(h*.45)} ${Y(17)} L${X(h*1.15)} ${Y(15)} C${X(h*1.3)} ${Y(11)} ${X(h*1.7)} ${Y(9)} ${X(h*2.5)} ${Y(11.5)} L${X(h*2.7)} ${Y(5.5)} C${X(h*1.5)} ${Y(1)} ${X(h)} ${Y(-6)} ${X(h*.8)} ${Y(-26)}Z"/>
+  <path class="schaduw" d="M${X(h*.8)} ${Y(-26)} C${X(h)} ${Y(-6)} ${X(h*1.5)} ${Y(1)} ${X(h*2.7)} ${Y(5.5)} L${X(h*2.6)} ${Y(9)} C${X(h*1.5)} ${Y(6)} ${X(h*.5)} ${Y(7)} ${X(h*.3)} ${Y(-1)} L${X(h)} ${Y(-1)}Z"/></g>`};
+/* tak of stam; een stam die op de grond begint krijgt vanzelf wortels */
+function limb(p0,c,p1,w0,w1,cls="wood",extra=""){
+  const [basis,...rest]=cls.split(" "),stam=p0[1]===200&&w0>=11,[vorm,sch]=limbs(p0,c,p1,w0,w1,!stam&&w0<8&&!rest.includes("recht"));
+  return `<g class="${rest.join(" ")}" ${extra}>${stam?wortels(p0[0],w0):""}<path class="${basis}" d="${vorm}"/>${w0>=2.5?`<path class="schaduw" d="${sch}"/>`:""}</g>`;
 }
+/* tak die langs zijn eigen lijn uitgroeit */
+let groeiNr=0;
+const groei=(a,c,b,w0,w1,dl=0,dur=1.6)=>{const id="groei"+(++groeiNr);return `<mask id="${id}" maskUnits="userSpaceOnUse" x="0" y="-10" width="400" height="280"><path class="a-draw" style="--d:${dl}s;animation-duration:${dur}s" pathLength="1" fill="none" stroke="#fff" stroke-width="${w0*3+4}" d="M${a} Q${c} ${b}"/></mask><g mask="url(#${id})">${limb(a,c,b,w0,w1)}</g>`};
 /* puntige knop, ang in graden (0 = naar rechts) */
 const bud=(x,y,ang,s=1,extra="")=>`<path class="budp" ${extra} transform="translate(${x} ${y}) rotate(${ang}) scale(${s})" d="M0 -3.2 C4 -3 8 -1.2 10 0 C8 1.2 4 3 0 3.2 Z"/>`;
 /* blad met nerf */
-const leaf=(x,y,ang,len=22,extra="")=>`<g ${extra} transform="translate(${x} ${y}) rotate(${ang})"><path class="leafy" d="M0 0 C${len*.3} ${-len*.32} ${len*.75} ${-len*.3} ${len} 0 C${len*.75} ${len*.3} ${len*.3} ${len*.32} 0 0Z"/><path class="vein" d="M1 0 L${len*.9} 0"/></g>`;
+const leaf=(x,y,ang,len=22,extra="")=>{const a=len*.16,q=v=>f(a+(len-a)*v),h=v=>f((len-a)*v);return `<g ${extra} transform="translate(${x} ${y}) rotate(${ang})"><path class="vein" d="M0 0 L${q(.1)} 0"/><path class="leafy" d="M${q(0)} 0 C${q(.12)} ${h(-.34)} ${q(.6)} ${h(-.38)} ${q(1)} 0 C${q(.6)} ${h(.38)} ${q(.12)} ${h(.34)} ${q(0)} 0Z"/><path class="schaduw" d="M${q(0)} 0 C${q(.12)} ${h(.34)} ${q(.6)} ${h(.38)} ${q(1)} 0Z"/><path class="nerf" d="M${q(0)} 0 H${q(.93)} M${q(.25)} 0 L${q(.42)} ${h(-.19)} M${q(.5)} 0 L${q(.66)} ${h(-.15)} M${q(.25)} 0 L${q(.42)} ${h(.19)} M${q(.5)} 0 L${q(.66)} ${h(.15)}"/></g>`};
 const d=v=>`style="--d:${v}s"`;
-const G=`<rect class="soil" x="0" y="200" width="400" height="60"/><path class="soil-line" d="M0 200 H400"/>`;
-const grass=`<path class="grass" d="M20 200 l-3 -9 M24 200 l2 -10 M60 200 l-2 -8 M64 200 l3 -9 M330 200 l-2 -9 M334 200 l3 -8 M372 200 l-3 -10 M376 200 l2 -8"/>`;
-const roots=(x,y=200)=>[[-34,22,1.6],[30,24,1.6],[-8,36,1.4],[16,14,1.2],[-20,10,1.1]].map(([dx,dy,w])=>limb([x,y],[x+dx*.4,y+dy*.8],[x+dx,y+dy],w*2.2,.6)).join("");
+const G=`<rect class="soil" x="0" y="200" width="400" height="60"/><path class="schaduw" d="M0 200 H400 V209 C360 213 330 207 290 210 S215 214 170 209 S70 213 0 208Z"/>
+  ${[[24,232,5,3],[62,246,3.5,2.2],[98,226,3,2],[118,250,5,3],[276,248,4,2.4],[306,228,5.5,3.2],[340,244,3,2],[372,226,4,2.6],[388,250,5,3]].map(([x,y,a,b])=>`<ellipse class="steen" cx="${x}" cy="${y}" rx="${a}" ry="${b}"/>`).join("")}`;
+const grass=`<path class="zode" d="M0 198.6 H400 V201.4 C340 203 300 200.6 240 202 S90 200.8 0 202Z"/><path class="grass" d="${Array.from({length:66},(_,i)=>{const x=3+i*6.05+(i*7%5)*.6,h=3.5+(i*13%7)*.65,z=(i*11%5)-2;return `M${f(x)} 200 q${f(z*.2)} ${f(-h*.6)} ${z} ${f(-h)}`}).join(" ")}"/>`;
 
 /* ===== ENTEN ===== */
 /* doorsnede-weergave van stengel met schors / groeilaag / hout; schuine snede volgens lijn y = a - k*(x-x0) */
@@ -1358,7 +1382,7 @@ function layers(top,bot,cutTop,cutBot){
 }
 const lenticels=(y0,y1)=>Array.from({length:Math.floor((y1-y0)/14)},(_,i)=>`<path class="lent" d="M${X0+(i%2?3:W-6)} ${y0+i*14} h3"/>`).join("");
 const stockCut=150;  /* snedelijn onderstam: van (150,150) naar (186,104) */
-const STOCK=`<g>${layers(0,200,stockCut,null)}${lenticels(160,196)}</g>`;
+const STOCK=`<g>${layers(0,262,stockCut,null)}${lenticels(160,256)}</g>`;
 const scion=(extra="")=>`<g ${extra}>${layers(10,null,null,stockCut)}${lenticels(16,90)}
   ${bud(X0+W,30,-28,1.3)}${bud(X0,62,208,1.3)}${bud(X0+W,88,-28,1.2)}
   <path class="bark" d="M${X0} 10 L${X0+W} 10 L${X0+W} 6 Q${X0+W/2} 2 ${X0} 6Z"/></g>`;
@@ -1370,17 +1394,31 @@ const motherBranch=`${limb([0,120],[120,100],[330,140],22,8)}
   ${limb([110,106],[130,70],[176,36],6,2.2)}${bud(150,52,-60,1)}${bud(166,42,-40,1)}
   ${limb([210,114],[236,76],[290,52],6,2.2)}${bud(250,76,-40,1)}${bud(272,60,-20,1)}
   ${limb([300,132],[312,100],[338,86],4,1.8)}`;
-const sticks=[0,1,2].map(i=>`<g transform="translate(${236+i*40} ${150+i*4}) rotate(${-6+i*6})">${limb([0,0],[1,40],[0,74],6,4.5)}${bud(3,16,-40,.9)}${bud(-3,38,220,.9)}${bud(3,58,-40,.9)}</g>`).join("");
+const sticks=[0,1,2].map(i=>`<g transform="translate(${236+i*40} ${150+i*4}) rotate(${-6+i*6})">${limb([0,0],[1,40],[0,74],6,4.5,"wood recht")}${bud(3,16,-40,.9)}${bud(-3,38,220,.9)}${bud(3,58,-40,.9)}</g>`).join("");
 
-const youngStock=x=>`${roots(x)}<path class="bark" d="M${x-7.5} 204 L${x-6.5} 116 L${x+6.5} 98 L${x+7.5} 204Z"/>
+const youngStock=x=>`${wortels(x,14.5)}<path class="bark" d="M${x-7.25} 202 L${x-6.5} 116 L${x+6.5} 98 L${x+7.25} 202Z"/><path class="schaduw" d="M${x+2} 105 L${x+6.5} 98 L${x+7.25} 200 L${x+2.2} 200Z"/>
   <path class="heart" d="M${x-5.2} 114 L${x+5.2} 100.5 L${x+6.5} 98 L${x-6.5} 116Z"/>
   ${[150,166,182].map((y,k)=>`<path class="lent" d="M${x+(k%2?-4:2)} ${y} h3"/>`).join("")}${bud(x+6.5,136,-30,.9)}${bud(x-6.5,160,210,.8)}`;
 
 /* geënt boompje van opzij: onderstam, entplek met tape en het stukje enthout */
-const entBasis=`${G}${grass}${roots(200)}${limb([200,200],[201,172],[200,144],13,11)}<path class="bark" d="M194.8 146 L195.6 90 L204.4 84 L205.2 146Z"/><rect class="tape" x="193" y="139" width="14" height="15" rx="2"/>`;
+const entBasis=`${G}${grass}${limb([200,200],[201,172],[200,144],13,11)}<path class="bark" d="M194.8 146 L195.6 90 L204.4 84 L205.2 146Z"/><path class="schaduw" d="M201.4 86 L204.4 84 L205.2 146 L201.6 146Z"/><path class="heart" d="M195.6 90 L204.4 84 L204.3 86 L195.6 92Z"/>${[0,1,2,3,4].map(i=>`<path class="tape" d="M193.4 ${138.5+i*3.4} L207 ${136+i*3.4} L207 ${139.8+i*3.4} L193.4 ${142.3+i*3.4}Z"/>`).join("")}`;
 /* blad dat op zijn eigen plek uitgroeit */
 const leafIn=(x,y,ang,len,dl)=>`<g transform="translate(${x} ${y}) rotate(${ang})">${leaf(0,0,0,len,`class="a-grow" style="--o:0% 50%;--d:${dl}s"`)}</g>`;
-const graftKnob=x=>`<ellipse class="wood" cx="${x+1}" cy="186" rx="7.5" ry="4.5"/>`;
+const graftKnob=x=>`<path class="wood" d="M${x-4} 168 C${x-4.6} 176 ${x-7.9} 180 ${x-7.9} 185 C${x-7.9} 190 ${x-7} 193 ${x-6.6} 199 L${x+7} 199 C${x+7.2} 193 ${x+8.2} 190 ${x+8} 184 C${x+7.8} 179 ${x+5.8} 176 ${x+4.8} 168Z"/><path class="schaduw" d="M${x+2} 168 L${x+4.8} 168 C${x+5.8} 176 ${x+7.8} 179 ${x+8} 184 C${x+8.2} 190 ${x+7.2} 193 ${x+7} 199 L${x+2.2} 199Z"/><path class="litteken" d="M${x-7} 188 Q${x} 187 ${x+7.2} 181"/>`;
+
+/* jonge boom met kroon, blad en een paar appels */
+const boomVol=(()=>{
+  const T=[[[201,104],[180,96],[148,70]],[[201,98],[224,90],[254,66]],[[201,80],[184,68],[164,42]],[[201,72],[218,62],[236,38]],[[201,54],[192,42],[184,22]],[[201,48],[210,38],[219,20]]];
+  const Z=[[[172,90],[164,92],[150,92]],[[228,87],[238,90],[252,88]],[[182,62],[172,62],[160,58]],[[219,58],[230,60],[242,56]]];
+  const op=([a,c,b],t)=>{const u=1-t;return [u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1],Math.atan2(2*u*(c[1]-a[1])+2*t*(b[1]-c[1]),2*u*(c[0]-a[0])+2*t*(b[0]-c[0]))*180/Math.PI]};
+  const B=[];
+  T.forEach((k,n)=>[.45,.62,.8,1].forEach((t,m)=>{const [x,y,h]=op(k,t);if(t===1)B.push([x,y,h]);else B.push([x,y,h+52],[x,y,h-52])}));
+  Z.forEach(k=>[.6,1].forEach(t=>{const [x,y,h]=op(k,t);if(t===1)B.push([x,y,h]);B.push([x,y,h+48],[x,y,h-48])}));
+  B.push([200,24,-90],[200,30,-40],[200,34,-140]);
+  const appel=(x,y,dl)=>`<g transform="translate(${x} ${y})"><g class="a-grow" style="--o:50% 0%;--d:${dl}s"><path class="woodline" stroke-width="1.1" d="M0 0 Q.6 2 0 4.4"/><path class="appel" d="M0 4.2 C2.4 2.6 6 3.8 5.8 7.6 C5.6 11.4 2.8 13.2 0 12.4 C-2.8 13.2 -5.6 11.4 -5.8 7.6 C-6 3.8 -2.4 2.6 0 4.2Z"/><path class="glans" d="M-3.8 6.6 Q-3.4 5 -2 4.9"/></g></g>`;
+  return {takken:[...T.map(k=>limb(...k,4.8,1.3)),...Z.map(k=>limb(...k,2.2,.8))].join(""),
+    blad:B.map(([x,y,h],k)=>leafIn(f(x),f(y),f(h),12+(k*5%4),f(.4+(k*7%12)*.07))).join("")+appel(168,86,1.7)+appel(237,84,1.9)+appel(176,55,2.1)+appel(226,50,2.3)};
+})();
 
 const ENTEN=[
  ["In de winter knip ik enthout van de moederboom: eenjarige scheuten van het oude ras, met goede knoppen.",
@@ -1411,24 +1449,23 @@ const ENTEN=[
   `${entBasis}
    ${limb([197,111],[186,106],[180,94],3,1.1,"wood a-grow",'style="--o:100% 100%;--d:.4s"')}${leafIn(180,94,215,13,1.2)}
    ${limb([203,129],[213,124],[218,113],2.8,1,"wood a-grow",'style="--o:0% 100%;--d:.5s"')}${leafIn(218,113,-40,13,1.3)}
-   ${limb([202,94],[212,70],[203,12],6.5,1.8,"wood a-grow",'style="--o:0% 100%;--d:.3s"')}
+   ${groei([202,95],[212,70],[203,12],6.5,1.8,.3,2)}
    ${leafIn(207,66,-20,21,1)}${leafIn(206,50,200,21,1.2)}${leafIn(205,34,-30,19,1.4)}${leafIn(203,15,-80,11,1.6)}
    <path class="good a-draw" ${d(2)} pathLength="1" d="M202 94 Q212 70 203 12"/>
    ${callout(203,92,150,78,"bovenste oog",1.6,"lbl-a")}${callout(208,57,256,46,"de nieuwe stam",2.6,"lbl-g")}`],
  ["Een paar jaar later is die ene scheut de stam, met de kroon erop. Alles boven de entplek is het oude ras, de wortels zijn van de onderstam.",
-  `${G}${grass}<g class="a-in">${roots(200)}${limb([200,200],[203,140],[200,24],14,2.6)}${graftKnob(200)}
-   ${[[[201,98],[184,86],[160,70]],[[201,90],[220,78],[244,62]],[[201,72],[188,60],[174,44]],[[201,64],[214,54],[226,38]]].map(([a,c,b])=>limb(a,c,b,4.6,1.5)).join("")}</g>
-   ${[[160,70,200],[172,78,120],[184,86,230],[244,62,-20],[232,70,40],[220,78,-60],[174,44,215],[184,56,130],[226,38,-35],[216,52,30],[200,26,-90],[201,40,-25],[201,48,205]].map(([x,y,r],k)=>leafIn(x,y,r,15,.5+k*.06)).join("")}
+  `${G}${grass}<g class="a-in">${boomVol.takken}${limb([200,200],[203,140],[200,22],14,2.4)}${graftKnob(200)}</g>
+   ${boomVol.blad}
    <path class="good a-draw" ${d(1.5)} pathLength="1" d="M201 168 Q203 124 200 26"/>
    <circle class="cut-hl a-draw" ${d(1.3)} pathLength="1" cx="201" cy="168" r="9"/>
    ${callout(210,166,256,152,"hier zat het oog",1.5,"lbl-a")}${callout(204,122,256,112,"de stam",2.4,"lbl-g")}${callout(193,186,140,176,"entplek",.9)}`]
 ];
 
 /* ===== PLANTEN ===== */
-const tree=(x,cls="",extra="")=>`<g class="${cls}" ${extra}>${roots(x)}${limb([x,200],[x+1,140],[x,52],11,3)}
+const tree=(x,cls="",extra="")=>`<g class="${cls}" ${extra}>${limb([x,200],[x+1,140],[x,52],11,3)}
   ${limb([x,104],[x-14,90],[x-34,70],5,1.6)}${limb([x,98],[x+16,84],[x+32,62],5,1.6)}${limb([x,84],[x-8,72],[x-18,56],4,1.4)}
   ${bud(x+3,140,-30,.8)}${bud(x-3,124,210,.8)}</g>`;
-const hole=`<path class="soil-dark" d="M130 200 L150 244 L262 244 L282 200 Z"/>`;
+const hole=`<rect class="zoom" x="130" y="188" width="152" height="12"/><path class="soil-dark" d="M130 200 L150 244 L262 244 L282 200 Z"/>`;
 const heap=`<path class="soil" d="M300 200 q34 -28 76 0 Z"/>`;
 const stakeP=x=>`<rect class="stake" x="${x-4}" y="70" width="8" height="172" rx="2"/><path class="stake-t" d="M${x-4} 70 L${x} 62 L${x+4} 70Z"/>`;
 const tie=`<path class="tie" d="M180 122 C192 108 212 136 212 122 C212 108 192 136 180 122"/>`;
@@ -1445,7 +1482,7 @@ const PLANTEN=[
    <g class="a-in" ${d(.9)}><path class="guide" d="M20 110 h70 l-6 -4 M90 110 l-6 4"/><path class="guide" d="M20 126 h56 l-6 -4 M76 126 l-6 4"/><text class="lbl" x="20" y="98">wind</text></g>`],
  ["Zet de boom ernaast in het gat. De entplek, de verdikking onderaan de stam, blijft een handbreedte boven de grond.",
   `${G}${grass}${hole}${heap}${stakeP(180)}<g class="a-drop" ${d(.2)}>${tree(205)}${graftKnob(205)}</g>
-   <g class="a-in" ${d(1.1)}><path class="guide" d="M214 186 h48"/><path class="guide" d="M268 186 v14"/><text class="lbl-a" x="228" y="174">entplek</text><text class="lbl" x="274" y="196">± 10 cm</text></g>`],
+   <g class="a-in" ${d(1.1)}><path class="guide" d="M214 186 h48"/><path class="guide" d="M268 186 v14"/><text class="lbl-a" x="220" y="178">entplek</text><text class="lbl" x="274" y="180">± 10 cm</text></g>`],
  ["Vul het gat aan, druk de grond voorzichtig aan en geef flink water.",
   `${G}${grass}${stakeP(180)}${tree(205)}${graftKnob(205)}
    ${[0,1,2,3,4].map(i=>`<ellipse class="water a-rain" ${d(i*.22)} cx="${170+i*18}" cy="140" rx="3" ry="5"/>`).join("")}`],
@@ -1466,7 +1503,7 @@ const gestel=(arr,w0=6,extra="")=>arr.map(([a,c,b])=>limb(a,c,b,w0,1.8,"wood",ex
 const greenOver=(arr,dl)=>arr.map(([a,c,b],i)=>`<path class="good a-draw" ${d(dl+i*.2)} pathLength="1" d="M${a} Q${c} ${b}"/>`).join("");
 const conc=[[TX,100],[206,80],[214,58]];
 const low=[[TX,146],[184,142],[170,134]];
-const twigs=`${limb([150,88],[140,74],[136,60],2.6,1)}${limb([248,84],[258,70],[262,56],2.6,1)}${limb([136,104],[126,94],[118,82],2.4,1)}${limb([270,98],[282,90],[290,78],2.4,1)}`;
+const twigs=`${limb([150,88],[140,74],[136,60],2.6,1)}${limb([248,84],[258,70],[262,56],2.6,1)}${limb([143,108],[130,98],[122,84],2.4,1)}${limb([256,104],[272,96],[282,80],2.4,1)}`;
 const SNOEIEN=[
  ["Snoei in de winter, als de boom in rust is. Wacht wel als het hard vriest.",
   `${G}${grass}<g class="a-in">${trunk(26,3)}${spilBuds}</g>
@@ -1480,7 +1517,7 @@ const SNOEIEN=[
  ["In het voorjaar lopen de bovenste knoppen uit tot nieuwe takken.",
   `${G}${grass}${limb([TX,200],[TX+1,150],[TX,92],12,6.5)}
    ${limb([TX,96],[TX+2,70],[TX,46],5,1.6,"wood a-grow",'style="--o:50% 100%"')}
-   ${G4.map(([a,c,b],i)=>limb(a,c,b,6,1.8,"wood a-grow",`style="--o:${b[0]<TX?"100%":"0%"} 100%;--d:${.3+i*.18}s"`)).join("")}
+   ${G4.map(([a,c,b],i)=>groei(a,c,b,6,1.8,.3+i*.18)).join("")}
    ${limb(conc[0],conc[1],conc[2],4,1.4,"wood a-grow",'style="--o:0% 100%;--d:1s"')}
    ${limb(low[0],low[1],low[2],3.5,1.2,"wood a-grow",'style="--o:100% 100%;--d:1.1s"')}`],
  ["Kies drie of vier takken die mooi rondom en schuin omhoog staan. Dat worden de gesteltakken van je kroon.",
@@ -1494,14 +1531,14 @@ const SNOEIEN=[
    ${callout(TX,60,120,40,"middentak",.4)}${callout(214,96,262,140,"knippen",.6,"lbl-a")}`],
  ["De winter erna: kort de gesteltakken een derde in, net boven een knop die naar buiten wijst.",
   `${G}${grass}${limb([TX,200],[TX+1,150],[TX,98],13,8)}${gestel(G4long,7.5)}
-   ${[[132,74,-1],[268,72,1],[134,104,-1],[264,100,1]].map(([x,y,s],i)=>`<line class="cut a-draw" ${d(.3+i*.2)} pathLength="1" x1="${x-8}" y1="${y-10}" x2="${x+8}" y2="${y+10}" transform="rotate(${s*-20} ${x} ${y})"/>${bud(x+s*3,y+(s>0?4:4),s>0?20:160,.9,`class="a-in" ${d(.6+i*.2)}`)}`).join("")}
+   ${[[132,76,-1,139,82],[268,72,1,259,79],[132,103,-1,140,108],[266,100,1,258,105]].map(([x,y,s,bx,by],i)=>`<line class="cut a-draw" ${d(.3+i*.2)} pathLength="1" x1="${x-8}" y1="${y-10}" x2="${x+8}" y2="${y+10}" transform="rotate(${s*-20} ${x} ${y})"/>${bud(bx,by,s>0?20:160,.9,`class="a-in" ${d(.6+i*.2)}`)}`).join("")}
    <g class="a-out" ${d(1.4)}>${[[[124,70],[118,66],[112,64]],[[276,66],[284,62],[292,58]],[[128,100],[124,98],[120,96]],[[272,94],[280,91],[288,88]]].map(([a,c,b])=>limb(a,c,b,3,1.8)).join("")}</g>
-   <text class="lbl-a a-in" ${d(1.2)} x="20" y="172">⅓ eraf, boven een</text><text class="lbl-a a-in" ${d(1.2)} x="20" y="188">knop naar buiten</text>`],
+   <text class="lbl-a a-in" ${d(1.2)} x="20" y="160">⅓ eraf, boven een</text><text class="lbl-a a-in" ${d(1.2)} x="20" y="176">knop naar buiten</text>`],
  ["Haal takken weg die naar binnen groeien of elkaar kruisen. Zo komen er licht en lucht in de kroon.",
   `${G}${grass}${limb([TX,200],[TX+1,150],[TX,98],13,8)}
    ${gestel([[[TX,108],[166,94],[132,74]],[[TX,104],[234,90],[268,72]],[[TX,124],[164,118],[134,104]],[[TX,120],[238,116],[264,100]]],7.5)}${twigs}
    <g class="a-out" ${d(1.1)}>${limb([150,88],[178,94],[196,76],3,1.2)}</g><path class="bad-l a-draw" pathLength="1" d="M150 88 Q178 94 196 76"/>
-   ${[[86,22],[116,12],[314,22],[284,12]].map(([x,y],i)=>`<line class="ray a-in" ${d(1.6+i*.1)} x1="${x}" y1="${y}" x2="${x+(x<200?14:-14)}" y2="${y+20}"/>`).join("")}
+   ${[[150,8],[116,12],[314,22],[284,12]].map(([x,y],i)=>`<line class="ray a-in" ${d(1.6+i*.1)} x1="${x}" y1="${y}" x2="${x+(x<200?14:-14)}" y2="${y+20}"/>`).join("")}
    <g class="a-in" ${d(.4)}><path class="guide" d="M166 90 L120 52"/><circle class="dotc" cx="166" cy="90" r="2"/><text class="lbl-a" x="16" y="46">groeit naar binnen</text></g>`]
 ];
 const FILMS={enten:ENTEN,planten:PLANTEN,snoeien:SNOEIEN};
