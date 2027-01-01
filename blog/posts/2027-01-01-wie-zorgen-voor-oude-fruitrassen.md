@@ -18,7 +18,7 @@ Een oud fruitras bestaat alleen zolang er bomen van staan. Verdwijnt de laatste 
 
 ## De Noordelijke Pomologische Vereniging
 
-In het Noorden is de Noordelijke Pomologische Vereniging (NPV) de centrale organisatie. De vereniging spoort oude fruitrassen op, houdt ze in stand en geeft advies over het planten en onderhouden van fruitbomen. Ze is betrokken geweest bij het herstel of de aanleg van veel openbare boomgaarden in Groningen, Friesland en Drenthe. Enthout van gevonden bomen wordt geënt en op ventdagen van de NPV aangeboden.
+In het Noorden is de Noordelijke Pomologische Vereniging (NPV) de centrale organisatie. De vereniging spoort oude fruitrassen op, houdt ze in stand en geeft advies over het planten en onderhouden van fruitbomen. Ze is betrokken geweest bij het herstel of de aanleg van veel openbare boomgaarden in Groningen, Friesland en Drenthe. Op de entdagen van de NPV is enthout van gevonden bomen beschikbaar: twijgen waarmee je het ras zelf op een onderstam kunt enten.
 
 Leden krijgen vier keer per jaar het blad *Pomospost*, met artikelen over rassen, geschiedenis en verzorging van fruitbomen. Verschillende bronnen van deze blog komen daaruit. Wie met oude fruitrassen bezig is, raad ik het lidmaatschap van de NPV, en daarmee de *Pomospost*, van harte aan.
 
